@@ -1,0 +1,3002 @@
+[
+  {
+    "word": "九寨沟",
+    "score": 5.113749,
+    "avg_fusion_score": 0.764787,
+    "doc_count": 101
+  },
+  {
+    "word": "隔离",
+    "score": 4.964481,
+    "avg_fusion_score": 0.807266,
+    "doc_count": 69
+  },
+  {
+    "word": "四月",
+    "score": 4.788948,
+    "avg_fusion_score": 0.852929,
+    "doc_count": 47
+  },
+  {
+    "word": "延安",
+    "score": 4.786419,
+    "avg_fusion_score": 0.605348,
+    "doc_count": 238
+  },
+  {
+    "word": "香港",
+    "score": 4.5471,
+    "avg_fusion_score": 0.75785,
+    "doc_count": 62
+  },
+  {
+    "word": "出票",
+    "score": 4.546679,
+    "avg_fusion_score": 0.827895,
+    "doc_count": 43
+  },
+  {
+    "word": "新城区",
+    "score": 4.514933,
+    "avg_fusion_score": 0.758277,
+    "doc_count": 60
+  },
+  {
+    "word": "包含",
+    "score": 4.462005,
+    "avg_fusion_score": 0.655468,
+    "doc_count": 110
+  },
+  {
+    "word": "婺源",
+    "score": 4.432349,
+    "avg_fusion_score": 0.81187,
+    "doc_count": 42
+  },
+  {
+    "word": "钟楼",
+    "score": 4.409612,
+    "avg_fusion_score": 0.471346,
+    "doc_count": 653
+  },
+  {
+    "word": "长安区",
+    "score": 4.353183,
+    "avg_fusion_score": 0.619902,
+    "doc_count": 128
+  },
+  {
+    "word": "机场",
+    "score": 4.283384,
+    "avg_fusion_score": 0.471627,
+    "doc_count": 540
+  },
+  {
+    "word": "蓝田县",
+    "score": 4.251846,
+    "avg_fusion_score": 0.77421,
+    "doc_count": 43
+  },
+  {
+    "word": "空调",
+    "score": 4.222498,
+    "avg_fusion_score": 0.748158,
+    "doc_count": 48
+  },
+  {
+    "word": "聚集地",
+    "score": 4.162724,
+    "avg_fusion_score": 0.767143,
+    "doc_count": 41
+  },
+  {
+    "word": "雁塔区",
+    "score": 4.157659,
+    "avg_fusion_score": 0.614295,
+    "doc_count": 107
+  },
+  {
+    "word": "学生证",
+    "score": 4.152187,
+    "avg_fusion_score": 0.506384,
+    "doc_count": 292
+  },
+  {
+    "word": "敦煌",
+    "score": 4.123792,
+    "avg_fusion_score": 0.759969,
+    "doc_count": 41
+  },
+  {
+    "word": "华山",
+    "score": 4.109069,
+    "avg_fusion_score": 0.419185,
+    "doc_count": 891
+  },
+  {
+    "word": "吴家",
+    "score": 4.099513,
+    "avg_fusion_score": 0.862168,
+    "doc_count": 25
+  },
+  {
+    "word": "山西",
+    "score": 4.093556,
+    "avg_fusion_score": 0.606014,
+    "doc_count": 106
+  },
+  {
+    "word": "来得及",
+    "score": 4.052682,
+    "avg_fusion_score": 0.57711,
+    "doc_count": 128
+  },
+  {
+    "word": "预约",
+    "score": 4.011758,
+    "avg_fusion_score": 0.488675,
+    "doc_count": 294
+  },
+  {
+    "word": "讲解",
+    "score": 4.009599,
+    "avg_fusion_score": 0.49776,
+    "doc_count": 264
+  },
+  {
+    "word": "金源大饭店",
+    "score": 4.009424,
+    "avg_fusion_score": 0.560778,
+    "doc_count": 140
+  },
+  {
+    "word": "壶口",
+    "score": 3.997233,
+    "avg_fusion_score": 0.534694,
+    "doc_count": 176
+  },
+  {
+    "word": "一块",
+    "score": 3.993566,
+    "avg_fusion_score": 0.658343,
+    "doc_count": 65
+  },
+  {
+    "word": "景德镇",
+    "score": 3.989789,
+    "avg_fusion_score": 0.749689,
+    "doc_count": 38
+  },
+  {
+    "word": "站票",
+    "score": 3.988402,
+    "avg_fusion_score": 0.869888,
+    "doc_count": 22
+  },
+  {
+    "word": "有多远",
+    "score": 3.982095,
+    "avg_fusion_score": 0.647522,
+    "doc_count": 69
+  },
+  {
+    "word": "周至县",
+    "score": 3.977855,
+    "avg_fusion_score": 0.720161,
+    "doc_count": 44
+  },
+  {
+    "word": "不合算",
+    "score": 3.972734,
+    "avg_fusion_score": 0.74152,
+    "doc_count": 39
+  },
+  {
+    "word": "停车",
+    "score": 3.959129,
+    "avg_fusion_score": 0.606897,
+    "doc_count": 90
+  },
+  {
+    "word": "多长时间",
+    "score": 3.952499,
+    "avg_fusion_score": 0.537203,
+    "doc_count": 162
+  },
+  {
+    "word": "莲湖区",
+    "score": 3.936173,
+    "avg_fusion_score": 0.697426,
+    "doc_count": 48
+  },
+  {
+    "word": "寄存",
+    "score": 3.927222,
+    "avg_fusion_score": 0.638599,
+    "doc_count": 69
+  },
+  {
+    "word": "下雪",
+    "score": 3.919481,
+    "avg_fusion_score": 0.71369,
+    "doc_count": 43
+  },
+  {
+    "word": "未央区",
+    "score": 3.906552,
+    "avg_fusion_score": 0.675715,
+    "doc_count": 53
+  },
+  {
+    "word": "碑林区",
+    "score": 3.896176,
+    "avg_fusion_score": 0.606289,
+    "doc_count": 84
+  },
+  {
+    "word": "成都",
+    "score": 3.88806,
+    "avg_fusion_score": 0.569021,
+    "doc_count": 112
+  },
+  {
+    "word": "结伴",
+    "score": 3.856135,
+    "avg_fusion_score": 0.710643,
+    "doc_count": 41
+  },
+  {
+    "word": "子房",
+    "score": 3.852376,
+    "avg_fusion_score": 0.923848,
+    "doc_count": 16
+  },
+  {
+    "word": "短袖",
+    "score": 3.851577,
+    "avg_fusion_score": 0.777437,
+    "doc_count": 29
+  },
+  {
+    "word": "开馆",
+    "score": 3.838908,
+    "avg_fusion_score": 0.70317,
+    "doc_count": 42
+  },
+  {
+    "word": "年卡",
+    "score": 3.834295,
+    "avg_fusion_score": 0.872955,
+    "doc_count": 19
+  },
+  {
+    "word": "半价",
+    "score": 3.794888,
+    "avg_fusion_score": 0.481423,
+    "doc_count": 234
+  },
+  {
+    "word": "临潼区",
+    "score": 3.751988,
+    "avg_fusion_score": 0.531798,
+    "doc_count": 131
+  },
+  {
+    "word": "姓名",
+    "score": 3.738683,
+    "avg_fusion_score": 0.693335,
+    "doc_count": 40
+  },
+  {
+    "word": "赶得及",
+    "score": 3.689999,
+    "avg_fusion_score": 0.868659,
+    "doc_count": 17
+  },
+  {
+    "word": "早餐",
+    "score": 3.680149,
+    "avg_fusion_score": 0.658939,
+    "doc_count": 46
+  },
+  {
+    "word": "行李",
+    "score": 3.670297,
+    "avg_fusion_score": 0.56537,
+    "doc_count": 88
+  },
+  {
+    "word": "研究生",
+    "score": 3.669278,
+    "avg_fusion_score": 0.790136,
+    "doc_count": 23
+  },
+  {
+    "word": "冰箱",
+    "score": 3.659258,
+    "avg_fusion_score": 0.861422,
+    "doc_count": 17
+  },
+  {
+    "word": "渭南",
+    "score": 3.657803,
+    "avg_fusion_score": 0.594789,
+    "doc_count": 69
+  },
+  {
+    "word": "准考证",
+    "score": 3.647219,
+    "avg_fusion_score": 0.605612,
+    "doc_count": 63
+  },
+  {
+    "word": "线路",
+    "score": 3.643288,
+    "avg_fusion_score": 0.48425,
+    "doc_count": 182
+  },
+  {
+    "word": "fi",
+    "score": 3.638861,
+    "avg_fusion_score": 0.721367,
+    "doc_count": 31
+  },
+  {
+    "word": "宾馆",
+    "score": 3.634885,
+    "avg_fusion_score": 0.53099,
+    "doc_count": 113
+  },
+  {
+    "word": "拉萨",
+    "score": 3.633217,
+    "avg_fusion_score": 0.708329,
+    "doc_count": 33
+  },
+  {
+    "word": "庐山",
+    "score": 3.631758,
+    "avg_fusion_score": 0.677876,
+    "doc_count": 39
+  },
+  {
+    "word": "法门寺",
+    "score": 3.627739,
+    "avg_fusion_score": 0.484225,
+    "doc_count": 178
+  },
+  {
+    "word": "北峰",
+    "score": 3.625782,
+    "avg_fusion_score": 0.527742,
+    "doc_count": 115
+  },
+  {
+    "word": "轮椅",
+    "score": 3.621806,
+    "avg_fusion_score": 0.738106,
+    "doc_count": 28
+  },
+  {
+    "word": "站到兵马俑",
+    "score": 3.619098,
+    "avg_fusion_score": 0.628874,
+    "doc_count": 52
+  },
+  {
+    "word": "双床",
+    "score": 3.606611,
+    "avg_fusion_score": 0.776641,
+    "doc_count": 23
+  },
+  {
+    "word": "取票",
+    "score": 3.600927,
+    "avg_fusion_score": 0.536311,
+    "doc_count": 103
+  },
+  {
+    "word": "衣服",
+    "score": 3.590986,
+    "avg_fusion_score": 0.523622,
+    "doc_count": 114
+  },
+  {
+    "word": "学生票",
+    "score": 3.588481,
+    "avg_fusion_score": 0.470352,
+    "doc_count": 196
+  },
+  {
+    "word": "深刻",
+    "score": 3.584287,
+    "avg_fusion_score": 0.762543,
+    "doc_count": 24
+  },
+  {
+    "word": "周岁",
+    "score": 3.578435,
+    "avg_fusion_score": 0.494368,
+    "doc_count": 149
+  },
+  {
+    "word": "向导",
+    "score": 3.578223,
+    "avg_fusion_score": 0.598637,
+    "doc_count": 61
+  },
+  {
+    "word": "治安",
+    "score": 3.578094,
+    "avg_fusion_score": 0.67233,
+    "doc_count": 38
+  },
+  {
+    "word": "特产",
+    "score": 3.577026,
+    "avg_fusion_score": 0.624489,
+    "doc_count": 51
+  },
+  {
+    "word": "人工讲解",
+    "score": 3.568235,
+    "avg_fusion_score": 0.66602,
+    "doc_count": 39
+  },
+  {
+    "word": "西宁",
+    "score": 3.564218,
+    "avg_fusion_score": 0.608438,
+    "doc_count": 56
+  },
+  {
+    "word": "館買票",
+    "score": 3.563958,
+    "avg_fusion_score": 0.912224,
+    "doc_count": 13
+  },
+  {
+    "word": "儿童票",
+    "score": 3.561171,
+    "avg_fusion_score": 0.733056,
+    "doc_count": 27
+  },
+  {
+    "word": "乘车",
+    "score": 3.557851,
+    "avg_fusion_score": 0.525673,
+    "doc_count": 107
+  },
+  {
+    "word": "优惠",
+    "score": 3.550361,
+    "avg_fusion_score": 0.434034,
+    "doc_count": 288
+  },
+  {
+    "word": "酒店",
+    "score": 3.548404,
+    "avg_fusion_score": 0.378495,
+    "doc_count": 662
+  },
+  {
+    "word": "街店",
+    "score": 3.545376,
+    "avg_fusion_score": 0.696885,
+    "doc_count": 32
+  },
+  {
+    "word": "灞桥区",
+    "score": 3.541343,
+    "avg_fusion_score": 0.644836,
+    "doc_count": 43
+  },
+  {
+    "word": "案板",
+    "score": 3.530984,
+    "avg_fusion_score": 0.682986,
+    "doc_count": 34
+  },
+  {
+    "word": "一天",
+    "score": 3.508909,
+    "avg_fusion_score": 0.381723,
+    "doc_count": 583
+  },
+  {
+    "word": "够用",
+    "score": 3.508898,
+    "avg_fusion_score": 0.582644,
+    "doc_count": 63
+  },
+  {
+    "word": "号线",
+    "score": 3.508003,
+    "avg_fusion_score": 0.479702,
+    "doc_count": 157
+  },
+  {
+    "word": "坑道",
+    "score": 3.505303,
+    "avg_fusion_score": 0.82518,
+    "doc_count": 17
+  },
+  {
+    "word": "注册",
+    "score": 3.499407,
+    "avg_fusion_score": 0.630003,
+    "doc_count": 45
+  },
+  {
+    "word": "能游",
+    "score": 3.493479,
+    "avg_fusion_score": 0.75228,
+    "doc_count": 23
+  },
+  {
+    "word": "讲解员",
+    "score": 3.491857,
+    "avg_fusion_score": 0.515922,
+    "doc_count": 107
+  },
+  {
+    "word": "够不够",
+    "score": 3.490068,
+    "avg_fusion_score": 0.68042,
+    "doc_count": 33
+  },
+  {
+    "word": "泾阳",
+    "score": 3.483826,
+    "avg_fusion_score": 0.732683,
+    "doc_count": 25
+  },
+  {
+    "word": "导游",
+    "score": 3.480133,
+    "avg_fusion_score": 0.44323,
+    "doc_count": 229
+  },
+  {
+    "word": "金锁关",
+    "score": 3.473881,
+    "avg_fusion_score": 0.625407,
+    "doc_count": 45
+  },
+  {
+    "word": "到華山",
+    "score": 3.471067,
+    "avg_fusion_score": 0.747454,
+    "doc_count": 23
+  },
+  {
+    "word": "西峰",
+    "score": 3.461923,
+    "avg_fusion_score": 0.466701,
+    "doc_count": 169
+  },
+  {
+    "word": "院校",
+    "score": 3.458891,
+    "avg_fusion_score": 0.616041,
+    "doc_count": 47
+  },
+  {
+    "word": "苍龙岭",
+    "score": 3.454056,
+    "avg_fusion_score": 0.612003,
+    "doc_count": 48
+  },
+  {
+    "word": "青岛",
+    "score": 3.447474,
+    "avg_fusion_score": 0.635331,
+    "doc_count": 41
+  },
+  {
+    "word": "订票",
+    "score": 3.446695,
+    "avg_fusion_score": 0.527085,
+    "doc_count": 91
+  },
+  {
+    "word": "华清宫",
+    "score": 3.440237,
+    "avg_fusion_score": 0.395252,
+    "doc_count": 415
+  },
+  {
+    "word": "十一月份",
+    "score": 3.431443,
+    "avg_fusion_score": 0.901267,
+    "doc_count": 12
+  },
+  {
+    "word": "能行",
+    "score": 3.423165,
+    "avg_fusion_score": 0.630851,
+    "doc_count": 41
+  },
+  {
+    "word": "三清山",
+    "score": 3.4227,
+    "avg_fusion_score": 0.643132,
+    "doc_count": 38
+  },
+  {
+    "word": "大唐不夜城",
+    "score": 3.417366,
+    "avg_fusion_score": 0.451444,
+    "doc_count": 188
+  },
+  {
+    "word": "身份证",
+    "score": 3.415112,
+    "avg_fusion_score": 0.406312,
+    "doc_count": 337
+  },
+  {
+    "word": "资格证",
+    "score": 3.414458,
+    "avg_fusion_score": 0.689205,
+    "doc_count": 29
+  },
+  {
+    "word": "一日游",
+    "score": 3.407958,
+    "avg_fusion_score": 0.38809,
+    "doc_count": 438
+  },
+  {
+    "word": "大人",
+    "score": 3.406196,
+    "avg_fusion_score": 0.534302,
+    "doc_count": 81
+  },
+  {
+    "word": "信号",
+    "score": 3.405418,
+    "avg_fusion_score": 0.894431,
+    "doc_count": 12
+  },
+  {
+    "word": "外地",
+    "score": 3.39945,
+    "avg_fusion_score": 0.568729,
+    "doc_count": 61
+  },
+  {
+    "word": "皇陵",
+    "score": 3.399173,
+    "avg_fusion_score": 0.605405,
+    "doc_count": 47
+  },
+  {
+    "word": "小吃店",
+    "score": 3.39295,
+    "avg_fusion_score": 0.641947,
+    "doc_count": 37
+  },
+  {
+    "word": "人多",
+    "score": 3.39133,
+    "avg_fusion_score": 0.463747,
+    "doc_count": 157
+  },
+  {
+    "word": "大院",
+    "score": 3.376134,
+    "avg_fusion_score": 0.614753,
+    "doc_count": 43
+  },
+  {
+    "word": "一个月",
+    "score": 3.370001,
+    "avg_fusion_score": 0.572872,
+    "doc_count": 57
+  },
+  {
+    "word": "从华山",
+    "score": 3.365539,
+    "avg_fusion_score": 0.525095,
+    "doc_count": 83
+  },
+  {
+    "word": "泳池",
+    "score": 3.35654,
+    "avg_fusion_score": 0.80494,
+    "doc_count": 16
+  },
+  {
+    "word": "驾照",
+    "score": 3.356287,
+    "avg_fusion_score": 0.970185,
+    "doc_count": 9
+  },
+  {
+    "word": "武当山",
+    "score": 3.350933,
+    "avg_fusion_score": 0.857698,
+    "doc_count": 13
+  },
+  {
+    "word": "包车",
+    "score": 3.348958,
+    "avg_fusion_score": 0.437712,
+    "doc_count": 199
+  },
+  {
+    "word": "票靠",
+    "score": 3.342483,
+    "avg_fusion_score": 0.81774,
+    "doc_count": 15
+  },
+  {
+    "word": "修路",
+    "score": 3.340251,
+    "avg_fusion_score": 0.835063,
+    "doc_count": 14
+  },
+  {
+    "word": "小东门",
+    "score": 3.334847,
+    "avg_fusion_score": 0.488058,
+    "doc_count": 112
+  },
+  {
+    "word": "报团",
+    "score": 3.327811,
+    "avg_fusion_score": 0.523442,
+    "doc_count": 80
+  },
+  {
+    "word": "世纪",
+    "score": 3.322292,
+    "avg_fusion_score": 0.462082,
+    "doc_count": 144
+  },
+  {
+    "word": "路回",
+    "score": 3.321105,
+    "avg_fusion_score": 0.519546,
+    "doc_count": 82
+  },
+  {
+    "word": "油菜花",
+    "score": 3.317175,
+    "avg_fusion_score": 0.646713,
+    "doc_count": 33
+  },
+  {
+    "word": "未满",
+    "score": 3.301062,
+    "avg_fusion_score": 0.719976,
+    "doc_count": 22
+  },
+  {
+    "word": "有没有",
+    "score": 3.299742,
+    "avg_fusion_score": 0.422645,
+    "doc_count": 222
+  },
+  {
+    "word": "要游",
+    "score": 3.295242,
+    "avg_fusion_score": 0.823811,
+    "doc_count": 14
+  },
+  {
+    "word": "高速",
+    "score": 3.270062,
+    "avg_fusion_score": 0.455446,
+    "doc_count": 143
+  },
+  {
+    "word": "高鐵",
+    "score": 3.267925,
+    "avg_fusion_score": 0.703709,
+    "doc_count": 23
+  },
+  {
+    "word": "广州",
+    "score": 3.264759,
+    "avg_fusion_score": 0.617694,
+    "doc_count": 37
+  },
+  {
+    "word": "太白山",
+    "score": 3.264339,
+    "avg_fusion_score": 0.641644,
+    "doc_count": 32
+  },
+  {
+    "word": "广播电视",
+    "score": 3.262331,
+    "avg_fusion_score": 0.910004,
+    "doc_count": 10
+  },
+  {
+    "word": "有学",
+    "score": 3.260819,
+    "avg_fusion_score": 0.556645,
+    "doc_count": 56
+  },
+  {
+    "word": "臨時",
+    "score": 3.260227,
+    "avg_fusion_score": 0.71107,
+    "doc_count": 22
+  },
+  {
+    "word": "板块",
+    "score": 3.259071,
+    "avg_fusion_score": 0.781566,
+    "doc_count": 16
+  },
+  {
+    "word": "打车",
+    "score": 3.255627,
+    "avg_fusion_score": 0.409899,
+    "doc_count": 244
+  },
+  {
+    "word": "謝謝",
+    "score": 3.253262,
+    "avg_fusion_score": 0.700552,
+    "doc_count": 23
+  },
+  {
+    "word": "未成年",
+    "score": 3.250023,
+    "avg_fusion_score": 0.779396,
+    "doc_count": 16
+  },
+  {
+    "word": "营地",
+    "score": 3.246209,
+    "avg_fusion_score": 0.727942,
+    "doc_count": 20
+  },
+  {
+    "word": "春节",
+    "score": 3.24244,
+    "avg_fusion_score": 0.452228,
+    "doc_count": 142
+  },
+  {
+    "word": "合算",
+    "score": 3.240517,
+    "avg_fusion_score": 0.792794,
+    "doc_count": 15
+  },
+  {
+    "word": "五人",
+    "score": 3.234671,
+    "avg_fusion_score": 0.76147,
+    "doc_count": 17
+  },
+  {
+    "word": "下山",
+    "score": 3.234336,
+    "avg_fusion_score": 0.464318,
+    "doc_count": 123
+  },
+  {
+    "word": "老人",
+    "score": 3.231643,
+    "avg_fusion_score": 0.422777,
+    "doc_count": 198
+  },
+  {
+    "word": "临潼",
+    "score": 3.229237,
+    "avg_fusion_score": 0.394777,
+    "doc_count": 288
+  },
+  {
+    "word": "人次",
+    "score": 3.227256,
+    "avg_fusion_score": 0.678724,
+    "doc_count": 25
+  },
+  {
+    "word": "補票",
+    "score": 3.223062,
+    "avg_fusion_score": 0.712505,
+    "doc_count": 21
+  },
+  {
+    "word": "旅游景点",
+    "score": 3.220044,
+    "avg_fusion_score": 0.554477,
+    "doc_count": 54
+  },
+  {
+    "word": "北到",
+    "score": 3.218581,
+    "avg_fusion_score": 0.638051,
+    "doc_count": 31
+  },
+  {
+    "word": "两人",
+    "score": 3.2178,
+    "avg_fusion_score": 0.721572,
+    "doc_count": 20
+  },
+  {
+    "word": "商务酒店",
+    "score": 3.217781,
+    "avg_fusion_score": 0.498152,
+    "doc_count": 86
+  },
+  {
+    "word": "关中书院",
+    "score": 3.214212,
+    "avg_fusion_score": 0.553473,
+    "doc_count": 54
+  },
+  {
+    "word": "汉中",
+    "score": 3.212035,
+    "avg_fusion_score": 0.555585,
+    "doc_count": 53
+  },
+  {
+    "word": "缆车",
+    "score": 3.211916,
+    "avg_fusion_score": 0.47183,
+    "doc_count": 110
+  },
+  {
+    "word": "黄陵",
+    "score": 3.210839,
+    "avg_fusion_score": 0.683093,
+    "doc_count": 24
+  },
+  {
+    "word": "长恨歌",
+    "score": 3.208357,
+    "avg_fusion_score": 0.420931,
+    "doc_count": 195
+  },
+  {
+    "word": "更近",
+    "score": 3.208327,
+    "avg_fusion_score": 0.802082,
+    "doc_count": 14
+  },
+  {
+    "word": "平遥",
+    "score": 3.206047,
+    "avg_fusion_score": 0.659955,
+    "doc_count": 27
+  },
+  {
+    "word": "菲尔德",
+    "score": 3.202876,
+    "avg_fusion_score": 0.718225,
+    "doc_count": 20
+  },
+  {
+    "word": "耳机",
+    "score": 3.197073,
+    "avg_fusion_score": 0.680165,
+    "doc_count": 24
+  },
+  {
+    "word": "没带",
+    "score": 3.195983,
+    "avg_fusion_score": 0.575377,
+    "doc_count": 45
+  },
+  {
+    "word": "壶口瀑布",
+    "score": 3.190161,
+    "avg_fusion_score": 0.367701,
+    "doc_count": 407
+  },
+  {
+    "word": "小朋友",
+    "score": 3.188894,
+    "avg_fusion_score": 0.591377,
+    "doc_count": 40
+  },
+  {
+    "word": "先去",
+    "score": 3.186009,
+    "avg_fusion_score": 0.430989,
+    "doc_count": 166
+  },
+  {
+    "word": "咸阳",
+    "score": 3.180949,
+    "avg_fusion_score": 0.381212,
+    "doc_count": 323
+  },
+  {
+    "word": "窗口",
+    "score": 3.175137,
+    "avg_fusion_score": 0.450037,
+    "doc_count": 131
+  },
+  {
+    "word": "支付宝",
+    "score": 3.174068,
+    "avg_fusion_score": 0.596413,
+    "doc_count": 38
+  },
+  {
+    "word": "真实",
+    "score": 3.172486,
+    "avg_fusion_score": 0.562113,
+    "doc_count": 48
+  },
+  {
+    "word": "影响",
+    "score": 3.172444,
+    "avg_fusion_score": 0.521144,
+    "doc_count": 66
+  },
+  {
+    "word": "跟团",
+    "score": 3.172272,
+    "avg_fusion_score": 0.50037,
+    "doc_count": 79
+  },
+  {
+    "word": "去一趟",
+    "score": 3.172225,
+    "avg_fusion_score": 0.618454,
+    "doc_count": 33
+  },
+  {
+    "word": "放假",
+    "score": 3.171011,
+    "avg_fusion_score": 0.628621,
+    "doc_count": 31
+  },
+  {
+    "word": "DAY",
+    "score": 3.170461,
+    "avg_fusion_score": 0.916469,
+    "doc_count": 9
+  },
+  {
+    "word": "银川",
+    "score": 3.169411,
+    "avg_fusion_score": 0.832444,
+    "doc_count": 12
+  },
+  {
+    "word": "打折",
+    "score": 3.161212,
+    "avg_fusion_score": 0.616307,
+    "doc_count": 33
+  },
+  {
+    "word": "座票",
+    "score": 3.158194,
+    "avg_fusion_score": 0.688816,
+    "doc_count": 22
+  },
+  {
+    "word": "可否",
+    "score": 3.156112,
+    "avg_fusion_score": 0.637058,
+    "doc_count": 29
+  },
+  {
+    "word": "西安站",
+    "score": 3.154687,
+    "avg_fusion_score": 0.504917,
+    "doc_count": 74
+  },
+  {
+    "word": "售票处",
+    "score": 3.152217,
+    "avg_fusion_score": 0.50607,
+    "doc_count": 73
+  },
+  {
+    "word": "安全可靠",
+    "score": 3.151449,
+    "avg_fusion_score": 0.806639,
+    "doc_count": 13
+  },
+  {
+    "word": "小孩",
+    "score": 3.150252,
+    "avg_fusion_score": 0.480618,
+    "doc_count": 92
+  },
+  {
+    "word": "去兵马俑的",
+    "score": 3.145532,
+    "avg_fusion_score": 0.458667,
+    "doc_count": 114
+  },
+  {
+    "word": "运城",
+    "score": 3.14372,
+    "avg_fusion_score": 0.946354,
+    "doc_count": 8
+  },
+  {
+    "word": "导游证",
+    "score": 3.141655,
+    "avg_fusion_score": 0.668375,
+    "doc_count": 24
+  },
+  {
+    "word": "永兴坊",
+    "score": 3.140517,
+    "avg_fusion_score": 0.406386,
+    "doc_count": 210
+  },
+  {
+    "word": "十六岁",
+    "score": 3.134388,
+    "avg_fusion_score": 0.751665,
+    "doc_count": 16
+  },
+  {
+    "word": "真的",
+    "score": 3.132876,
+    "avg_fusion_score": 0.502965,
+    "doc_count": 73
+  },
+  {
+    "word": "买票",
+    "score": 3.132777,
+    "avg_fusion_score": 0.389968,
+    "doc_count": 260
+  },
+  {
+    "word": "印象",
+    "score": 3.132241,
+    "avg_fusion_score": 0.610659,
+    "doc_count": 33
+  },
+  {
+    "word": "仪式",
+    "score": 3.126635,
+    "avg_fusion_score": 0.673284,
+    "doc_count": 23
+  },
+  {
+    "word": "早晚",
+    "score": 3.121838,
+    "avg_fusion_score": 0.550353,
+    "doc_count": 49
+  },
+  {
+    "word": "暖气",
+    "score": 3.121232,
+    "avg_fusion_score": 0.763611,
+    "doc_count": 15
+  },
+  {
+    "word": "郭杜",
+    "score": 3.117108,
+    "avg_fusion_score": 0.797849,
+    "doc_count": 13
+  },
+  {
+    "word": "正宗",
+    "score": 3.113221,
+    "avg_fusion_score": 0.570246,
+    "doc_count": 42
+  },
+  {
+    "word": "直达车",
+    "score": 3.112439,
+    "avg_fusion_score": 0.548696,
+    "doc_count": 49
+  },
+  {
+    "word": "地铁",
+    "score": 3.106386,
+    "avg_fusion_score": 0.360745,
+    "doc_count": 389
+  },
+  {
+    "word": "投币",
+    "score": 3.104768,
+    "avg_fusion_score": 0.79469,
+    "doc_count": 13
+  },
+  {
+    "word": "大学",
+    "score": 3.100285,
+    "avg_fusion_score": 0.533855,
+    "doc_count": 54
+  },
+  {
+    "word": "参观券",
+    "score": 3.099006,
+    "avg_fusion_score": 0.536034,
+    "doc_count": 53
+  },
+  {
+    "word": "几点",
+    "score": 3.098458,
+    "avg_fusion_score": 0.441227,
+    "doc_count": 128
+  },
+  {
+    "word": "卫生",
+    "score": 3.097527,
+    "avg_fusion_score": 0.694601,
+    "doc_count": 20
+  },
+  {
+    "word": "停车位",
+    "score": 3.09306,
+    "avg_fusion_score": 0.683766,
+    "doc_count": 21
+  },
+  {
+    "word": "租车",
+    "score": 3.089168,
+    "avg_fusion_score": 0.478241,
+    "doc_count": 86
+  },
+  {
+    "word": "过年",
+    "score": 3.087298,
+    "avg_fusion_score": 0.538991,
+    "doc_count": 51
+  },
+  {
+    "word": "咸阳市",
+    "score": 3.086933,
+    "avg_fusion_score": 0.541525,
+    "doc_count": 50
+  },
+  {
+    "word": "上車",
+    "score": 3.08431,
+    "avg_fusion_score": 0.66417,
+    "doc_count": 23
+  },
+  {
+    "word": "一边",
+    "score": 3.079923,
+    "avg_fusion_score": 0.62168,
+    "doc_count": 29
+  },
+  {
+    "word": "排队",
+    "score": 3.07905,
+    "avg_fusion_score": 0.386534,
+    "doc_count": 248
+  },
+  {
+    "word": "情侣",
+    "score": 3.074801,
+    "avg_fusion_score": 0.737376,
+    "doc_count": 16
+  },
+  {
+    "word": "北京",
+    "score": 3.073472,
+    "avg_fusion_score": 0.477029,
+    "doc_count": 85
+  },
+  {
+    "word": "额外收费",
+    "score": 3.073377,
+    "avg_fusion_score": 0.768344,
+    "doc_count": 14
+  },
+  {
+    "word": "饮料",
+    "score": 3.073327,
+    "avg_fusion_score": 0.807208,
+    "doc_count": 12
+  },
+  {
+    "word": "天气",
+    "score": 3.069595,
+    "avg_fusion_score": 0.449238,
+    "doc_count": 112
+  },
+  {
+    "word": "买到",
+    "score": 3.069267,
+    "avg_fusion_score": 0.484123,
+    "doc_count": 79
+  },
+  {
+    "word": "下边",
+    "score": 3.064064,
+    "avg_fusion_score": 0.65981,
+    "doc_count": 23
+  },
+  {
+    "word": "开放",
+    "score": 3.063372,
+    "avg_fusion_score": 0.367514,
+    "doc_count": 321
+  },
+  {
+    "word": "大唐芙蓉园",
+    "score": 3.061247,
+    "avg_fusion_score": 0.355963,
+    "doc_count": 386
+  },
+  {
+    "word": "下雨",
+    "score": 3.0547,
+    "avg_fusion_score": 0.559527,
+    "doc_count": 42
+  },
+  {
+    "word": "多久",
+    "score": 3.051771,
+    "avg_fusion_score": 0.422167,
+    "doc_count": 148
+  },
+  {
+    "word": "苏州",
+    "score": 3.051056,
+    "avg_fusion_score": 0.641667,
+    "doc_count": 25
+  },
+  {
+    "word": "航空",
+    "score": 3.049029,
+    "avg_fusion_score": 0.627633,
+    "doc_count": 27
+  },
+  {
+    "word": "不能取消",
+    "score": 3.047486,
+    "avg_fusion_score": 0.730825,
+    "doc_count": 16
+  },
+  {
+    "word": "票价",
+    "score": 3.043275,
+    "avg_fusion_score": 0.394853,
+    "doc_count": 207
+  },
+  {
+    "word": "婴儿车",
+    "score": 3.042239,
+    "avg_fusion_score": 0.778685,
+    "doc_count": 13
+  },
+  {
+    "word": "父母",
+    "score": 3.03759,
+    "avg_fusion_score": 0.681161,
+    "doc_count": 20
+  },
+  {
+    "word": "预约购票",
+    "score": 3.036819,
+    "avg_fusion_score": 0.582944,
+    "doc_count": 35
+  },
+  {
+    "word": "首发",
+    "score": 3.034735,
+    "avg_fusion_score": 0.661889,
+    "doc_count": 22
+  },
+  {
+    "word": "通用",
+    "score": 3.034198,
+    "avg_fusion_score": 0.670754,
+    "doc_count": 21
+  },
+  {
+    "word": "户口本",
+    "score": 3.028231,
+    "avg_fusion_score": 0.47632,
+    "doc_count": 80
+  },
+  {
+    "word": "白鹿仓",
+    "score": 3.025018,
+    "avg_fusion_score": 0.643561,
+    "doc_count": 24
+  },
+  {
+    "word": "华清池",
+    "score": 3.02496,
+    "avg_fusion_score": 0.305805,
+    "doc_count": 948
+  },
+  {
+    "word": "洛阳龙门石窟",
+    "score": 3.021419,
+    "avg_fusion_score": 0.711269,
+    "doc_count": 17
+  },
+  {
+    "word": "更好",
+    "score": 3.020944,
+    "avg_fusion_score": 0.567641,
+    "doc_count": 38
+  },
+  {
+    "word": "西安北站",
+    "score": 3.020938,
+    "avg_fusion_score": 0.397109,
+    "doc_count": 193
+  },
+  {
+    "word": "中巴",
+    "score": 3.020179,
+    "avg_fusion_score": 0.549938,
+    "doc_count": 43
+  },
+  {
+    "word": "方便快捷",
+    "score": 3.019723,
+    "avg_fusion_score": 0.598629,
+    "doc_count": 31
+  },
+  {
+    "word": "危险",
+    "score": 3.018641,
+    "avg_fusion_score": 0.815752,
+    "doc_count": 11
+  },
+  {
+    "word": "下来",
+    "score": 3.013951,
+    "avg_fusion_score": 0.442749,
+    "doc_count": 110
+  },
+  {
+    "word": "羽绒服",
+    "score": 3.011295,
+    "avg_fusion_score": 0.554948,
+    "doc_count": 41
+  },
+  {
+    "word": "珍宝馆",
+    "score": 3.010917,
+    "avg_fusion_score": 0.436693,
+    "doc_count": 117
+  },
+  {
+    "word": "末班",
+    "score": 3.007821,
+    "avg_fusion_score": 0.532937,
+    "doc_count": 48
+  },
+  {
+    "word": "凭身份证",
+    "score": 3.006221,
+    "avg_fusion_score": 0.44593,
+    "doc_count": 105
+  },
+  {
+    "word": "退票",
+    "score": 3.00611,
+    "avg_fusion_score": 0.572819,
+    "doc_count": 36
+  },
+  {
+    "word": "车下",
+    "score": 3.004652,
+    "avg_fusion_score": 0.68407,
+    "doc_count": 19
+  },
+  {
+    "word": "武士",
+    "score": 3.002428,
+    "avg_fusion_score": 0.63144,
+    "doc_count": 25
+  },
+  {
+    "word": "以下",
+    "score": 2.998637,
+    "avg_fusion_score": 0.370292,
+    "doc_count": 272
+  },
+  {
+    "word": "西安南站",
+    "score": 2.998243,
+    "avg_fusion_score": 0.617179,
+    "doc_count": 27
+  },
+  {
+    "word": "全价",
+    "score": 2.997764,
+    "avg_fusion_score": 0.6627,
+    "doc_count": 21
+  },
+  {
+    "word": "百度",
+    "score": 2.99527,
+    "avg_fusion_score": 0.539242,
+    "doc_count": 45
+  },
+  {
+    "word": "参加",
+    "score": 2.994084,
+    "avg_fusion_score": 0.545187,
+    "doc_count": 43
+  },
+  {
+    "word": "飞机场",
+    "score": 2.990537,
+    "avg_fusion_score": 0.622075,
+    "doc_count": 26
+  },
+  {
+    "word": "动物园",
+    "score": 2.989986,
+    "avg_fusion_score": 0.680731,
+    "doc_count": 19
+  },
+  {
+    "word": "杭州",
+    "score": 2.987336,
+    "avg_fusion_score": 0.614934,
+    "doc_count": 27
+  },
+  {
+    "word": "一米",
+    "score": 2.986965,
+    "avg_fusion_score": 0.730763,
+    "doc_count": 15
+  },
+  {
+    "word": "收费",
+    "score": 2.985411,
+    "avg_fusion_score": 0.390933,
+    "doc_count": 197
+  },
+  {
+    "word": "号码",
+    "score": 2.981408,
+    "avg_fusion_score": 0.530999,
+    "doc_count": 47
+  },
+  {
+    "word": "丽山",
+    "score": 2.977089,
+    "avg_fusion_score": 0.619278,
+    "doc_count": 26
+  },
+  {
+    "word": "博物",
+    "score": 2.976494,
+    "avg_fusion_score": 0.625986,
+    "doc_count": 25
+  },
+  {
+    "word": "大酒店",
+    "score": 2.974425,
+    "avg_fusion_score": 0.458178,
+    "doc_count": 88
+  },
+  {
+    "word": "有机",
+    "score": 2.97346,
+    "avg_fusion_score": 0.521619,
+    "doc_count": 50
+  },
+  {
+    "word": "昆明池",
+    "score": 2.971375,
+    "avg_fusion_score": 0.85892,
+    "doc_count": 9
+  },
+  {
+    "word": "有车",
+    "score": 2.971167,
+    "avg_fusion_score": 0.526443,
+    "doc_count": 48
+  },
+  {
+    "word": "房能",
+    "score": 2.970474,
+    "avg_fusion_score": 0.687303,
+    "doc_count": 18
+  },
+  {
+    "word": "领取",
+    "score": 2.970465,
+    "avg_fusion_score": 0.489684,
+    "doc_count": 65
+  },
+  {
+    "word": "支付",
+    "score": 2.970318,
+    "avg_fusion_score": 0.558128,
+    "doc_count": 38
+  },
+  {
+    "word": "免票",
+    "score": 2.969732,
+    "avg_fusion_score": 0.381008,
+    "doc_count": 220
+  },
+  {
+    "word": "领票",
+    "score": 2.968502,
+    "avg_fusion_score": 0.463149,
+    "doc_count": 83
+  },
+  {
+    "word": "凌晨",
+    "score": 2.968414,
+    "avg_fusion_score": 0.479564,
+    "doc_count": 71
+  },
+  {
+    "word": "换票",
+    "score": 2.966257,
+    "avg_fusion_score": 0.506362,
+    "doc_count": 56
+  },
+  {
+    "word": "合适",
+    "score": 2.963663,
+    "avg_fusion_score": 0.379913,
+    "doc_count": 221
+  },
+  {
+    "word": "真空",
+    "score": 2.963097,
+    "avg_fusion_score": 0.758428,
+    "doc_count": 13
+  },
+  {
+    "word": "西安火车站",
+    "score": 2.962803,
+    "avg_fusion_score": 0.350237,
+    "doc_count": 350
+  },
+  {
+    "word": "孩子",
+    "score": 2.962133,
+    "avg_fusion_score": 0.377258,
+    "doc_count": 229
+  },
+  {
+    "word": "学生",
+    "score": 2.959035,
+    "avg_fusion_score": 0.387479,
+    "doc_count": 197
+  },
+  {
+    "word": "温州",
+    "score": 2.958994,
+    "avg_fusion_score": 0.82539,
+    "doc_count": 10
+  },
+  {
+    "word": "宝鸡",
+    "score": 2.95748,
+    "avg_fusion_score": 0.509265,
+    "doc_count": 54
+  },
+  {
+    "word": "带回家",
+    "score": 2.956401,
+    "avg_fusion_score": 0.628963,
+    "doc_count": 24
+  },
+  {
+    "word": "星岸",
+    "score": 2.955783,
+    "avg_fusion_score": 0.854413,
+    "doc_count": 9
+  },
+  {
+    "word": "坐火车",
+    "score": 2.955081,
+    "avg_fusion_score": 0.447745,
+    "doc_count": 95
+  },
+  {
+    "word": "临汾",
+    "score": 2.954922,
+    "avg_fusion_score": 0.520927,
+    "doc_count": 49
+  },
+  {
+    "word": "楼主",
+    "score": 2.954867,
+    "avg_fusion_score": 0.520918,
+    "doc_count": 49
+  },
+  {
+    "word": "加床",
+    "score": 2.951446,
+    "avg_fusion_score": 0.931078,
+    "doc_count": 7
+  },
+  {
+    "word": "请池",
+    "score": 2.950665,
+    "avg_fusion_score": 0.823067,
+    "doc_count": 10
+  },
+  {
+    "word": "成人",
+    "score": 2.950244,
+    "avg_fusion_score": 0.443099,
+    "doc_count": 99
+  },
+  {
+    "word": "路到",
+    "score": 2.950037,
+    "avg_fusion_score": 0.325781,
+    "doc_count": 530
+  },
+  {
+    "word": "海口",
+    "score": 2.949262,
+    "avg_fusion_score": 0.852528,
+    "doc_count": 9
+  },
+  {
+    "word": "长寿路",
+    "score": 2.948462,
+    "avg_fusion_score": 0.796787,
+    "doc_count": 11
+  },
+  {
+    "word": "是从",
+    "score": 2.948046,
+    "avg_fusion_score": 0.429871,
+    "doc_count": 114
+  },
+  {
+    "word": "几路",
+    "score": 2.946103,
+    "avg_fusion_score": 0.634409,
+    "doc_count": 23
+  },
+  {
+    "word": "气温",
+    "score": 2.94592,
+    "avg_fusion_score": 0.505053,
+    "doc_count": 55
+  },
+  {
+    "word": "少年儿童",
+    "score": 2.941798,
+    "avg_fusion_score": 0.820594,
+    "doc_count": 10
+  },
+  {
+    "word": "正常",
+    "score": 2.937684,
+    "avg_fusion_score": 0.412059,
+    "doc_count": 138
+  },
+  {
+    "word": "秦始皇陵",
+    "score": 2.935614,
+    "avg_fusion_score": 0.370991,
+    "doc_count": 239
+  },
+  {
+    "word": "海洋馆",
+    "score": 2.93557,
+    "avg_fusion_score": 0.668342,
+    "doc_count": 19
+  },
+  {
+    "word": "宠物",
+    "score": 2.935234,
+    "avg_fusion_score": 0.848473,
+    "doc_count": 9
+  },
+  {
+    "word": "高陵区",
+    "score": 2.934785,
+    "avg_fusion_score": 0.751182,
+    "doc_count": 13
+  },
+  {
+    "word": "去华",
+    "score": 2.934354,
+    "avg_fusion_score": 0.751072,
+    "doc_count": 13
+  },
+  {
+    "word": "超市",
+    "score": 2.933859,
+    "avg_fusion_score": 0.576684,
+    "doc_count": 32
+  },
+  {
+    "word": "难买",
+    "score": 2.933194,
+    "avg_fusion_score": 0.770402,
+    "doc_count": 12
+  },
+  {
+    "word": "公交车",
+    "score": 2.932751,
+    "avg_fusion_score": 0.355779,
+    "doc_count": 301
+  },
+  {
+    "word": "划算",
+    "score": 2.930044,
+    "avg_fusion_score": 0.494044,
+    "doc_count": 59
+  },
+  {
+    "word": "限行",
+    "score": 2.929957,
+    "avg_fusion_score": 0.769552,
+    "doc_count": 12
+  },
+  {
+    "word": "客站",
+    "score": 2.925616,
+    "avg_fusion_score": 0.452922,
+    "doc_count": 86
+  },
+  {
+    "word": "插销",
+    "score": 2.925018,
+    "avg_fusion_score": 0.715607,
+    "doc_count": 15
+  },
+  {
+    "word": "美术馆",
+    "score": 2.923974,
+    "avg_fusion_score": 0.701205,
+    "doc_count": 16
+  },
+  {
+    "word": "套票",
+    "score": 2.916802,
+    "avg_fusion_score": 0.540918,
+    "doc_count": 40
+  },
+  {
+    "word": "健康",
+    "score": 2.916459,
+    "avg_fusion_score": 0.540854,
+    "doc_count": 40
+  },
+  {
+    "word": "双人",
+    "score": 2.915119,
+    "avg_fusion_score": 0.547756,
+    "doc_count": 38
+  },
+  {
+    "word": "帝陵博物院",
+    "score": 2.914044,
+    "avg_fusion_score": 0.464998,
+    "doc_count": 75
+  },
+  {
+    "word": "上车",
+    "score": 2.912835,
+    "avg_fusion_score": 0.434723,
+    "doc_count": 102
+  },
+  {
+    "word": "問題",
+    "score": 2.911041,
+    "avg_fusion_score": 0.626859,
+    "doc_count": 23
+  },
+  {
+    "word": "优惠券",
+    "score": 2.909602,
+    "avg_fusion_score": 0.673218,
+    "doc_count": 18
+  },
+  {
+    "word": "不热",
+    "score": 2.90845,
+    "avg_fusion_score": 0.697483,
+    "doc_count": 16
+  },
+  {
+    "word": "科技",
+    "score": 2.907142,
+    "avg_fusion_score": 0.550032,
+    "doc_count": 37
+  },
+  {
+    "word": "曲江新区",
+    "score": 2.904376,
+    "avg_fusion_score": 0.633457,
+    "doc_count": 22
+  },
+  {
+    "word": "先玩",
+    "score": 2.903494,
+    "avg_fusion_score": 0.784635,
+    "doc_count": 11
+  },
+  {
+    "word": "窗户",
+    "score": 2.903485,
+    "avg_fusion_score": 0.809907,
+    "doc_count": 10
+  },
+  {
+    "word": "电瓶车",
+    "score": 2.902604,
+    "avg_fusion_score": 0.541778,
+    "doc_count": 39
+  },
+  {
+    "word": "值得",
+    "score": 2.901601,
+    "avg_fusion_score": 0.426245,
+    "doc_count": 110
+  },
+  {
+    "word": "火车站",
+    "score": 2.900714,
+    "avg_fusion_score": 0.306515,
+    "doc_count": 704
+  },
+  {
+    "word": "开城",
+    "score": 2.899919,
+    "avg_fusion_score": 0.609882,
+    "doc_count": 25
+  },
+  {
+    "word": "高考",
+    "score": 2.897005,
+    "avg_fusion_score": 0.584758,
+    "doc_count": 29
+  },
+  {
+    "word": "公园",
+    "score": 2.893808,
+    "avg_fusion_score": 0.370958,
+    "doc_count": 221
+  },
+  {
+    "word": "行李寄存",
+    "score": 2.891806,
+    "avg_fusion_score": 0.52969,
+    "doc_count": 42
+  },
+  {
+    "word": "校区",
+    "score": 2.890808,
+    "avg_fusion_score": 0.529507,
+    "doc_count": 42
+  },
+  {
+    "word": "正规",
+    "score": 2.890641,
+    "avg_fusion_score": 0.466999,
+    "doc_count": 71
+  },
+  {
+    "word": "先后顺序",
+    "score": 2.890151,
+    "avg_fusion_score": 0.648099,
+    "doc_count": 20
+  },
+  {
+    "word": "自行车",
+    "score": 2.889388,
+    "avg_fusion_score": 0.511953,
+    "doc_count": 48
+  },
+  {
+    "word": "纺织城",
+    "score": 2.886752,
+    "avg_fusion_score": 0.482954,
+    "doc_count": 61
+  },
+  {
+    "word": "方便",
+    "score": 2.885682,
+    "avg_fusion_score": 0.311637,
+    "doc_count": 611
+  },
+  {
+    "word": "十六周岁",
+    "score": 2.885495,
+    "avg_fusion_score": 0.667641,
+    "doc_count": 18
+  },
+  {
+    "word": "免税店",
+    "score": 2.885439,
+    "avg_fusion_score": 0.910255,
+    "doc_count": 7
+  },
+  {
+    "word": "赛格",
+    "score": 2.884432,
+    "avg_fusion_score": 0.58222,
+    "doc_count": 29
+  },
+  {
+    "word": "青海湖",
+    "score": 2.881936,
+    "avg_fusion_score": 0.561859,
+    "doc_count": 33
+  },
+  {
+    "word": "表演",
+    "score": 2.880203,
+    "avg_fusion_score": 0.423102,
+    "doc_count": 110
+  },
+  {
+    "word": "路过",
+    "score": 2.879985,
+    "avg_fusion_score": 0.458202,
+    "doc_count": 76
+  },
+  {
+    "word": "洛阳",
+    "score": 2.876704,
+    "avg_fusion_score": 0.491074,
+    "doc_count": 56
+  },
+  {
+    "word": "陕博",
+    "score": 2.87458,
+    "avg_fusion_score": 0.407437,
+    "doc_count": 131
+  },
+  {
+    "word": "上海",
+    "score": 2.872999,
+    "avg_fusion_score": 0.413132,
+    "doc_count": 122
+  },
+  {
+    "word": "大概",
+    "score": 2.871241,
+    "avg_fusion_score": 0.355257,
+    "doc_count": 269
+  },
+  {
+    "word": "堵车",
+    "score": 2.87085,
+    "avg_fusion_score": 0.506106,
+    "doc_count": 49
+  },
+  {
+    "word": "网上",
+    "score": 2.870595,
+    "avg_fusion_score": 0.351146,
+    "doc_count": 287
+  },
+  {
+    "word": "适合",
+    "score": 2.870024,
+    "avg_fusion_score": 0.441013,
+    "doc_count": 89
+  },
+  {
+    "word": "自驾游",
+    "score": 2.862474,
+    "avg_fusion_score": 0.440933,
+    "doc_count": 88
+  },
+  {
+    "word": "中文",
+    "score": 2.861267,
+    "avg_fusion_score": 0.70001,
+    "doc_count": 15
+  },
+  {
+    "word": "开通",
+    "score": 2.860604,
+    "avg_fusion_score": 0.512197,
+    "doc_count": 46
+  },
+  {
+    "word": "西塘",
+    "score": 2.859466,
+    "avg_fusion_score": 0.772737,
+    "doc_count": 11
+  },
+  {
+    "word": "月底",
+    "score": 2.859143,
+    "avg_fusion_score": 0.48603,
+    "doc_count": 57
+  },
+  {
+    "word": "好玩",
+    "score": 2.856214,
+    "avg_fusion_score": 0.413531,
+    "doc_count": 118
+  },
+  {
+    "word": "滑雪场",
+    "score": 2.853778,
+    "avg_fusion_score": 0.7712,
+    "doc_count": 11
+  },
+  {
+    "word": "可行",
+    "score": 2.852812,
+    "avg_fusion_score": 0.575838,
+    "doc_count": 29
+  },
+  {
+    "word": "停车场",
+    "score": 2.852056,
+    "avg_fusion_score": 0.448609,
+    "doc_count": 80
+  },
+  {
+    "word": "行李箱",
+    "score": 2.850415,
+    "avg_fusion_score": 0.729587,
+    "doc_count": 13
+  },
+  {
+    "word": "月份",
+    "score": 2.850058,
+    "avg_fusion_score": 0.435845,
+    "doc_count": 91
+  },
+  {
+    "word": "户县",
+    "score": 2.849772,
+    "avg_fusion_score": 0.592794,
+    "doc_count": 26
+  },
+  {
+    "word": "机票",
+    "score": 2.846316,
+    "avg_fusion_score": 0.398669,
+    "doc_count": 139
+  },
+  {
+    "word": "东边",
+    "score": 2.842112,
+    "avg_fusion_score": 0.54974,
+    "doc_count": 34
+  },
+  {
+    "word": "哪滴",
+    "score": 2.84024,
+    "avg_fusion_score": 0.767541,
+    "doc_count": 11
+  },
+  {
+    "word": "乾陵",
+    "score": 2.838908,
+    "avg_fusion_score": 0.427298,
+    "doc_count": 98
+  },
+  {
+    "word": "好吃",
+    "score": 2.836035,
+    "avg_fusion_score": 0.464275,
+    "doc_count": 67
+  },
+  {
+    "word": "华城",
+    "score": 2.834156,
+    "avg_fusion_score": 0.655762,
+    "doc_count": 18
+  },
+  {
+    "word": "科技馆",
+    "score": 2.832407,
+    "avg_fusion_score": 0.818749,
+    "doc_count": 9
+  },
+  {
+    "word": "大雁塔",
+    "score": 2.831486,
+    "avg_fusion_score": 0.299265,
+    "doc_count": 703
+  },
+  {
+    "word": "国庆节",
+    "score": 2.831191,
+    "avg_fusion_score": 0.617495,
+    "doc_count": 22
+  },
+  {
+    "word": "车会",
+    "score": 2.826398,
+    "avg_fusion_score": 0.942133,
+    "doc_count": 6
+  },
+  {
+    "word": "距离",
+    "score": 2.825176,
+    "avg_fusion_score": 0.392403,
+    "doc_count": 145
+  },
+  {
+    "word": "异味",
+    "score": 2.823427,
+    "avg_fusion_score": 0.941142,
+    "doc_count": 6
+  },
+  {
+    "word": "所有",
+    "score": 2.821827,
+    "avg_fusion_score": 0.472092,
+    "doc_count": 61
+  },
+  {
+    "word": "退款",
+    "score": 2.821075,
+    "avg_fusion_score": 0.676529,
+    "doc_count": 16
+  },
+  {
+    "word": "单独",
+    "score": 2.820749,
+    "avg_fusion_score": 0.487904,
+    "doc_count": 53
+  },
+  {
+    "word": "大学生",
+    "score": 2.820224,
+    "avg_fusion_score": 0.537398,
+    "doc_count": 36
+  },
+  {
+    "word": "人不多",
+    "score": 2.819263,
+    "avg_fusion_score": 0.740478,
+    "doc_count": 12
+  },
+  {
+    "word": "天宇",
+    "score": 2.81883,
+    "avg_fusion_score": 0.632105,
+    "doc_count": 20
+  },
+  {
+    "word": "证在",
+    "score": 2.81735,
+    "avg_fusion_score": 0.631773,
+    "doc_count": 20
+  },
+  {
+    "word": "兵马俑博物馆",
+    "score": 2.817021,
+    "avg_fusion_score": 0.342537,
+    "doc_count": 297
+  },
+  {
+    "word": "华阴",
+    "score": 2.81567,
+    "avg_fusion_score": 0.56834,
+    "doc_count": 29
+  },
+  {
+    "word": "订单",
+    "score": 2.814591,
+    "avg_fusion_score": 0.528867,
+    "doc_count": 38
+  },
+  {
+    "word": "偏软",
+    "score": 2.810612,
+    "avg_fusion_score": 0.886649,
+    "doc_count": 7
+  },
+  {
+    "word": "住宿",
+    "score": 2.810433,
+    "avg_fusion_score": 0.369437,
+    "doc_count": 193
+  },
+  {
+    "word": "国际",
+    "score": 2.810171,
+    "avg_fusion_score": 0.404097,
+    "doc_count": 122
+  },
+  {
+    "word": "找个",
+    "score": 2.807672,
+    "avg_fusion_score": 0.52068,
+    "doc_count": 40
+  },
+  {
+    "word": "分公司",
+    "score": 2.807227,
+    "avg_fusion_score": 0.999955,
+    "doc_count": 5
+  },
+  {
+    "word": "小吃街",
+    "score": 2.805355,
+    "avg_fusion_score": 0.497064,
+    "doc_count": 48
+  },
+  {
+    "word": "张家界",
+    "score": 2.804926,
+    "avg_fusion_score": 0.686227,
+    "doc_count": 15
+  },
+  {
+    "word": "三号",
+    "score": 2.80487,
+    "avg_fusion_score": 0.556037,
+    "doc_count": 31
+  },
+  {
+    "word": "享受",
+    "score": 2.804715,
+    "avg_fusion_score": 0.420344,
+    "doc_count": 100
+  },
+  {
+    "word": "半天",
+    "score": 2.804332,
+    "avg_fusion_score": 0.395086,
+    "doc_count": 135
+  },
+  {
+    "word": "当然",
+    "score": 2.803885,
+    "avg_fusion_score": 0.425801,
+    "doc_count": 94
+  },
+  {
+    "word": "错峰",
+    "score": 2.803458,
+    "avg_fusion_score": 0.782005,
+    "doc_count": 10
+  },
+  {
+    "word": "开车",
+    "score": 2.803376,
+    "avg_fusion_score": 0.427697,
+    "doc_count": 92
+  },
+  {
+    "word": "摆渡车",
+    "score": 2.803029,
+    "avg_fusion_score": 0.507468,
+    "doc_count": 44
+  },
+  {
+    "word": "大连",
+    "score": 2.802187,
+    "avg_fusion_score": 0.810014,
+    "doc_count": 9
+  },
+  {
+    "word": "平时",
+    "score": 2.799533,
+    "avg_fusion_score": 0.541504,
+    "doc_count": 34
+  },
+  {
+    "word": "轻工",
+    "score": 2.79886,
+    "avg_fusion_score": 0.595446,
+    "doc_count": 24
+  },
+  {
+    "word": "提前",
+    "score": 2.798705,
+    "avg_fusion_score": 0.350583,
+    "doc_count": 251
+  },
+  {
+    "word": "问题",
+    "score": 2.797966,
+    "avg_fusion_score": 0.354134,
+    "doc_count": 237
+  },
+  {
+    "word": "散客",
+    "score": 2.797402,
+    "avg_fusion_score": 0.670852,
+    "doc_count": 16
+  },
+  {
+    "word": "拼车",
+    "score": 2.796464,
+    "avg_fusion_score": 0.549678,
+    "doc_count": 32
+  },
+  {
+    "word": "古迹",
+    "score": 2.795967,
+    "avg_fusion_score": 0.540814,
+    "doc_count": 34
+  },
+  {
+    "word": "店付",
+    "score": 2.792325,
+    "avg_fusion_score": 0.698081,
+    "doc_count": 14
+  },
+  {
+    "word": "一件",
+    "score": 2.791806,
+    "avg_fusion_score": 0.683017,
+    "doc_count": 15
+  },
+  {
+    "word": "复式",
+    "score": 2.789396,
+    "avg_fusion_score": 0.993603,
+    "doc_count": 5
+  },
+  {
+    "word": "有木有",
+    "score": 2.789202,
+    "avg_fusion_score": 0.732582,
+    "doc_count": 12
+  },
+  {
+    "word": "花钱",
+    "score": 2.788634,
+    "avg_fusion_score": 0.593271,
+    "doc_count": 24
+  },
+  {
+    "word": "现场",
+    "score": 2.787593,
+    "avg_fusion_score": 0.366435,
+    "doc_count": 193
+  },
+  {
+    "word": "吉县",
+    "score": 2.78733,
+    "avg_fusion_score": 0.600219,
+    "doc_count": 23
+  },
+  {
+    "word": "安全",
+    "score": 2.786491,
+    "avg_fusion_score": 0.484196,
+    "doc_count": 52
+  },
+  {
+    "word": "昆明",
+    "score": 2.78643,
+    "avg_fusion_score": 0.586014,
+    "doc_count": 25
+  },
+  {
+    "word": "几月份",
+    "score": 2.785868,
+    "avg_fusion_score": 0.731707,
+    "doc_count": 12
+  },
+  {
+    "word": "应该",
+    "score": 2.782154,
+    "avg_fusion_score": 0.348015,
+    "doc_count": 253
+  },
+  {
+    "word": "青旅",
+    "score": 2.781735,
+    "avg_fusion_score": 0.654845,
+    "doc_count": 17
+  },
+  {
+    "word": "制冷",
+    "score": 2.781592,
+    "avg_fusion_score": 0.927197,
+    "doc_count": 6
+  },
+  {
+    "word": "伴游",
+    "score": 2.778932,
+    "avg_fusion_score": 0.876656,
+    "doc_count": 7
+  },
+  {
+    "word": "旺季",
+    "score": 2.77434,
+    "avg_fusion_score": 0.415792,
+    "doc_count": 100
+  },
+  {
+    "word": "温度",
+    "score": 2.774156,
+    "avg_fusion_score": 0.549948,
+    "doc_count": 31
+  },
+  {
+    "word": "就够",
+    "score": 2.772672,
+    "avg_fusion_score": 0.528337,
+    "doc_count": 36
+  },
+  {
+    "word": "游点",
+    "score": 2.76896,
+    "avg_fusion_score": 0.986324,
+    "doc_count": 5
+  },
+  {
+    "word": "带件",
+    "score": 2.768819,
+    "avg_fusion_score": 0.772343,
+    "doc_count": 10
+  },
+  {
+    "word": "肯定",
+    "score": 2.76868,
+    "avg_fusion_score": 0.407494,
+    "doc_count": 109
+  },
+  {
+    "word": "预定",
+    "score": 2.76751,
+    "avg_fusion_score": 0.4021,
+    "doc_count": 116
+  },
+  {
+    "word": "外籍",
+    "score": 2.765475,
+    "avg_fusion_score": 0.726351,
+    "doc_count": 12
+  },
+  {
+    "word": "做好",
+    "score": 2.762653,
+    "avg_fusion_score": 0.53437,
+    "doc_count": 34
+  },
+  {
+    "word": "多少度",
+    "score": 2.762515,
+    "avg_fusion_score": 0.798546,
+    "doc_count": 9
+  },
+  {
+    "word": "班车",
+    "score": 2.760718,
+    "avg_fusion_score": 0.379422,
+    "doc_count": 153
+  },
+  {
+    "word": "取消",
+    "score": 2.7594,
+    "avg_fusion_score": 0.486459,
+    "doc_count": 49
+  },
+  {
+    "word": "购票",
+    "score": 2.756568,
+    "avg_fusion_score": 0.376947,
+    "doc_count": 157
+  },
+  {
+    "word": "外套",
+    "score": 2.754712,
+    "avg_fusion_score": 0.468278,
+    "doc_count": 57
+  },
+  {
+    "word": "一去",
+    "score": 2.754538,
+    "avg_fusion_score": 0.579307,
+    "doc_count": 25
+  },
+  {
+    "word": "通知书",
+    "score": 2.754142,
+    "avg_fusion_score": 0.617599,
+    "doc_count": 20
+  },
+  {
+    "word": "一起",
+    "score": 2.752646,
+    "avg_fusion_score": 0.383382,
+    "doc_count": 143
+  },
+  {
+    "word": "按摩",
+    "score": 2.750685,
+    "avg_fusion_score": 0.867745,
+    "doc_count": 7
+  },
+  {
+    "word": "今天",
+    "score": 2.749854,
+    "avg_fusion_score": 0.460051,
+    "doc_count": 61
+  },
+  {
+    "word": "最多",
+    "score": 2.749383,
+    "avg_fusion_score": 0.503602,
+    "doc_count": 42
+  },
+  {
+    "word": "几环",
+    "score": 2.748491,
+    "avg_fusion_score": 0.916164,
+    "doc_count": 6
+  },
+  {
+    "word": "进去",
+    "score": 2.748171,
+    "avg_fusion_score": 0.370904,
+    "doc_count": 168
+  },
+  {
+    "word": "证能",
+    "score": 2.747889,
+    "avg_fusion_score": 0.560006,
+    "doc_count": 28
+  },
+  {
+    "word": "旅行社",
+    "score": 2.745112,
+    "avg_fusion_score": 0.44939,
+    "doc_count": 67
+  },
+  {
+    "word": "宜川",
+    "score": 2.744903,
+    "avg_fusion_score": 0.530937,
+    "doc_count": 34
+  },
+  {
+    "word": "大同",
+    "score": 2.744367,
+    "avg_fusion_score": 0.686092,
+    "doc_count": 14
+  },
+  {
+    "word": "剩余时间",
+    "score": 2.743499,
+    "avg_fusion_score": 0.825876,
+    "doc_count": 8
+  },
+  {
+    "word": "带上",
+    "score": 2.739231,
+    "avg_fusion_score": 0.48053,
+    "doc_count": 50
+  },
+  {
+    "word": "旅游专线",
+    "score": 2.738891,
+    "avg_fusion_score": 0.418845,
+    "doc_count": 91
+  },
+  {
+    "word": "弟弟",
+    "score": 2.735817,
+    "avg_fusion_score": 0.974518,
+    "doc_count": 5
+  },
+  {
+    "word": "南段",
+    "score": 2.735123,
+    "avg_fusion_score": 0.588977,
+    "doc_count": 23
+  },
+  {
+    "word": "好像",
+    "score": 2.734747,
+    "avg_fusion_score": 0.466841,
+    "doc_count": 56
+  },
+  {
+    "word": "多远",
+    "score": 2.734385,
+    "avg_fusion_score": 0.524889,
+    "doc_count": 35
+  },
+  {
+    "word": "沿途",
+    "score": 2.734337,
+    "avg_fusion_score": 0.546867,
+    "doc_count": 30
+  },
+  {
+    "word": "太白",
+    "score": 2.731395,
+    "avg_fusion_score": 0.699123,
+    "doc_count": 13
+  },
+  {
+    "word": "点才",
+    "score": 2.730328,
+    "avg_fusion_score": 0.631738,
+    "doc_count": 18
+  },
+  {
+    "word": "求解",
+    "score": 2.728226,
+    "avg_fusion_score": 0.761019,
+    "doc_count": 10
+  },
+  {
+    "word": "严重",
+    "score": 2.727291,
+    "avg_fusion_score": 0.594834,
+    "doc_count": 22
+  },
+  {
+    "word": "会展中心",
+    "score": 2.726454,
+    "avg_fusion_score": 0.580042,
+    "doc_count": 24
+  },
+  {
+    "word": "四个",
+    "score": 2.72391,
+    "avg_fusion_score": 0.485138,
+    "doc_count": 47
+  },
+  {
+    "word": "版块",
+    "score": 2.722547,
+    "avg_fusion_score": 0.696858,
+    "doc_count": 13
+  },
+  {
+    "word": "北路",
+    "score": 2.72166,
+    "avg_fusion_score": 0.444042,
+    "doc_count": 68
+  },
+  {
+    "word": "石榴",
+    "score": 2.720357,
+    "avg_fusion_score": 0.629431,
+    "doc_count": 18
+  },
+  {
+    "word": "大约",
+    "score": 2.720158,
+    "avg_fusion_score": 0.389223,
+    "doc_count": 125
+  },
+  {
+    "word": "当地",
+    "score": 2.719545,
+    "avg_fusion_score": 0.367462,
+    "doc_count": 167
+  },
+  {
+    "word": "刚去",
+    "score": 2.717117,
+    "avg_fusion_score": 0.679279,
+    "doc_count": 14
+  },
+  {
+    "word": "秦始皇",
+    "score": 2.715603,
+    "avg_fusion_score": 0.34371,
+    "doc_count": 237
+  },
+  {
+    "word": "刷卡",
+    "score": 2.713776,
+    "avg_fusion_score": 0.638847,
+    "doc_count": 17
+  },
+  {
+    "word": "八点",
+    "score": 2.713764,
+    "avg_fusion_score": 0.816924,
+    "doc_count": 8
+  },
+  {
+    "word": "食宿",
+    "score": 2.710938,
+    "avg_fusion_score": 0.663232,
+    "doc_count": 15
+  },
+  {
+    "word": "同行",
+    "score": 2.7077,
+    "avg_fusion_score": 0.583072,
+    "doc_count": 23
+  },
+  {
+    "word": "星程",
+    "score": 2.707308,
+    "avg_fusion_score": 0.964362,
+    "doc_count": 5
+  },
+  {
+    "word": "最快",
+    "score": 2.707303,
+    "avg_fusion_score": 0.466185,
+    "doc_count": 54
+  },
+  {
+    "word": "未成年人",
+    "score": 2.704514,
+    "avg_fusion_score": 0.463666,
+    "doc_count": 55
+  },
+  {
+    "word": "不近",
+    "score": 2.704194,
+    "avg_fusion_score": 0.963253,
+    "doc_count": 5
+  },
+  {
+    "word": "季节",
+    "score": 2.704065,
+    "avg_fusion_score": 0.463589,
+    "doc_count": 55
+  },
+  {
+    "word": "火车",
+    "score": 2.703224,
+    "avg_fusion_score": 0.342934,
+    "doc_count": 234
+  },
+  {
+    "word": "不要",
+    "score": 2.702998,
+    "avg_fusion_score": 0.353285,
+    "doc_count": 199
+  },
+  {
+    "word": "定制",
+    "score": 2.702791,
+    "avg_fusion_score": 0.648163,
+    "doc_count": 16
+  },
+  {
+    "word": "景点",
+    "score": 2.702377,
+    "avg_fusion_score": 0.286495,
+    "doc_count": 689
+  },
+  {
+    "word": "小吃",
+    "score": 2.702254,
+    "avg_fusion_score": 0.356976,
+    "doc_count": 188
+  },
+  {
+    "word": "保证",
+    "score": 2.701912,
+    "avg_fusion_score": 0.605887,
+    "doc_count": 20
+  },
+  {
+    "word": "day",
+    "score": 2.701903,
+    "avg_fusion_score": 0.962437,
+    "doc_count": 5
+  },
+  {
+    "word": "市中心",
+    "score": 2.700881,
+    "avg_fusion_score": 0.488974,
+    "doc_count": 44
+  },
+  {
+    "word": "两三天",
+    "score": 2.700665,
+    "avg_fusion_score": 0.614861,
+    "doc_count": 19
+  },
+  {
+    "word": "省钱",
+    "score": 2.699348,
+    "avg_fusion_score": 0.544861,
+    "doc_count": 29
+  },
+  {
+    "word": "小时",
+    "score": 2.699078,
+    "avg_fusion_score": 0.295236,
+    "doc_count": 563
+  },
+  {
+    "word": "骊山",
+    "score": 2.698764,
+    "avg_fusion_score": 0.334137,
+    "doc_count": 268
+  },
+  {
+    "word": "太热",
+    "score": 2.697016,
+    "avg_fusion_score": 0.604789,
+    "doc_count": 20
+  },
+  {
+    "word": "药王",
+    "score": 2.696371,
+    "avg_fusion_score": 0.779426,
+    "doc_count": 9
+  },
+  {
+    "word": "一次",
+    "score": 2.69534,
+    "avg_fusion_score": 0.496721,
+    "doc_count": 41
+  },
+  {
+    "word": "北上",
+    "score": 2.695151,
+    "avg_fusion_score": 0.534286,
+    "doc_count": 31
+  },
+  {
+    "word": "一共",
+    "score": 2.694856,
+    "avg_fusion_score": 0.517301,
+    "doc_count": 35
+  },
+  {
+    "word": "途中",
+    "score": 2.694799,
+    "avg_fusion_score": 0.604292,
+    "doc_count": 20
+  },
+  {
+    "word": "修大床",
+    "score": 2.694389,
+    "avg_fusion_score": 0.811092,
+    "doc_count": 8
+  },
+  {
+    "word": "接送",
+    "score": 2.693448,
+    "avg_fusion_score": 0.502739,
+    "doc_count": 39
+  },
+  {
+    "word": "两边",
+    "score": 2.69306,
+    "avg_fusion_score": 0.603902,
+    "doc_count": 20
+  },
+  {
+    "word": "鄠邑区",
+    "score": 2.691282,
+    "avg_fusion_score": 0.52469,
+    "doc_count": 33
+  },
+  {
+    "word": "看点",
+    "score": 2.690745,
+    "avg_fusion_score": 0.706723,
+    "doc_count": 12
+  },
+  {
+    "word": "西安鼓楼",
+    "score": 2.687696,
+    "avg_fusion_score": 0.532808,
+    "doc_count": 31
+  },
+  {
+    "word": "高铁站",
+    "score": 2.68561,
+    "avg_fusion_score": 0.426032,
+    "doc_count": 77
+  },
+  {
+    "word": "足够",
+    "score": 2.685216,
+    "avg_fusion_score": 0.441106,
+    "doc_count": 66
+  },
+  {
+    "word": "提供",
+    "score": 2.685105,
+    "avg_fusion_score": 0.414641,
+    "doc_count": 87
+  }
+]

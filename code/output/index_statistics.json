@@ -1,0 +1,11 @@
+{
+  "total_documents": 11859,
+  "vocabulary_size": 13660,
+  "total_index_entries": 13660,
+  "total_token_count": 525886,
+  "average_doc_length": 44.3,
+  "max_doc_length": 1300,
+  "min_doc_length": 0,
+  "min_df_filter": 1,
+  "filters_applied": []
+}

@@ -1,0 +1,59 @@
+{
+  "category_doc_count": {
+    "attraction": 3594,
+    "food": 1096,
+    "hotel": 1929,
+    "transport": 2668,
+    "shopping": 492,
+    "guide": 2080
+  },
+  "total_documents": 11859,
+  "category_keywords_top5": {
+    "attraction": [
+      "香积寺",
+      "朱雀门",
+      "杜公祠",
+      "天文台",
+      "薰衣草"
+    ],
+    "food": [
+      "魔幻",
+      "驾坡",
+      "减压",
+      "九龙潭",
+      "秦始皇帝陵"
+    ],
+    "hotel": [
+      "雁塔路",
+      "胜利",
+      "世园",
+      "珍藏",
+      "浪漫"
+    ],
+    "transport": [
+      "天坛",
+      "糖坊",
+      "花谷",
+      "葛牌",
+      "荷花"
+    ],
+    "shopping": [
+      "粉巷",
+      "护城河",
+      "音乐学院",
+      "规则",
+      "宝庆寺"
+    ],
+    "guide": [
+      "南五台",
+      "赵公明",
+      "金龙峡",
+      "辋川",
+      "农耕"
+    ]
+  },
+  "average_probability": 0.9027,
+  "average_summary_length": 62.5,
+  "category_coverage": 1.0,
+  "doc_access_integrity": 0.9688
+}

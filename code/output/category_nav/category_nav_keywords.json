@@ -1,0 +1,1214 @@
+{
+  "attraction": [
+    {
+      "word": "香积寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "朱雀门",
+      "avg_score": 1.0
+    },
+    {
+      "word": "杜公祠",
+      "avg_score": 1.0
+    },
+    {
+      "word": "天文台",
+      "avg_score": 1.0
+    },
+    {
+      "word": "薰衣草",
+      "avg_score": 1.0
+    },
+    {
+      "word": "天台",
+      "avg_score": 1.0
+    },
+    {
+      "word": "陶艺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "三元",
+      "avg_score": 1.0
+    },
+    {
+      "word": "太奥",
+      "avg_score": 1.0
+    },
+    {
+      "word": "奇石",
+      "avg_score": 1.0
+    },
+    {
+      "word": "仙游寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "仙台",
+      "avg_score": 1.0
+    },
+    {
+      "word": "老君",
+      "avg_score": 1.0
+    },
+    {
+      "word": "竹海",
+      "avg_score": 1.0
+    },
+    {
+      "word": "沣河",
+      "avg_score": 1.0
+    },
+    {
+      "word": "渭桥",
+      "avg_score": 1.0
+    },
+    {
+      "word": "大楼",
+      "avg_score": 1.0
+    },
+    {
+      "word": "兴庆",
+      "avg_score": 1.0
+    },
+    {
+      "word": "香米",
+      "avg_score": 1.0
+    },
+    {
+      "word": "贾平凹",
+      "avg_score": 1.0
+    },
+    {
+      "word": "二马路",
+      "avg_score": 1.0
+    },
+    {
+      "word": "建强",
+      "avg_score": 1.0
+    },
+    {
+      "word": "石化",
+      "avg_score": 1.0
+    },
+    {
+      "word": "天池",
+      "avg_score": 1.0
+    },
+    {
+      "word": "塔林",
+      "avg_score": 1.0
+    },
+    {
+      "word": "唐市",
+      "avg_score": 1.0
+    },
+    {
+      "word": "关公",
+      "avg_score": 1.0
+    },
+    {
+      "word": "兵马俑三号坑",
+      "avg_score": 1.0
+    },
+    {
+      "word": "路南",
+      "avg_score": 1.0
+    },
+    {
+      "word": "感恩",
+      "avg_score": 1.0
+    },
+    {
+      "word": "欧亚",
+      "avg_score": 1.0
+    },
+    {
+      "word": "龙泉寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "近点",
+      "avg_score": 1.0
+    },
+    {
+      "word": "Day",
+      "avg_score": 1.0
+    },
+    {
+      "word": "八分熟",
+      "avg_score": 1.0
+    },
+    {
+      "word": "出入口",
+      "avg_score": 1.0
+    },
+    {
+      "word": "腊月",
+      "avg_score": 1.0
+    },
+    {
+      "word": "凤县",
+      "avg_score": 1.0
+    },
+    {
+      "word": "一部",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西門",
+      "avg_score": 1.0
+    },
+    {
+      "word": "buff",
+      "avg_score": 1.0
+    },
+    {
+      "word": "不管怎么",
+      "avg_score": 1.0
+    },
+    {
+      "word": "古风",
+      "avg_score": 1.0
+    },
+    {
+      "word": "接下来",
+      "avg_score": 1.0
+    },
+    {
+      "word": "限行",
+      "avg_score": 1.0
+    },
+    {
+      "word": "怀化",
+      "avg_score": 1.0
+    },
+    {
+      "word": "露营",
+      "avg_score": 1.0
+    },
+    {
+      "word": "抉择",
+      "avg_score": 1.0
+    },
+    {
+      "word": "蜻蜓点水",
+      "avg_score": 1.0
+    },
+    {
+      "word": "一月份",
+      "avg_score": 1.0
+    }
+  ],
+  "food": [
+    {
+      "word": "魔幻",
+      "avg_score": 1.0
+    },
+    {
+      "word": "驾坡",
+      "avg_score": 1.0
+    },
+    {
+      "word": "减压",
+      "avg_score": 1.0
+    },
+    {
+      "word": "九龙潭",
+      "avg_score": 1.0
+    },
+    {
+      "word": "秦始皇帝陵",
+      "avg_score": 1.0
+    },
+    {
+      "word": "比起",
+      "avg_score": 1.0
+    },
+    {
+      "word": "八月份",
+      "avg_score": 1.0
+    },
+    {
+      "word": "八月",
+      "avg_score": 1.0
+    },
+    {
+      "word": "秋高气爽",
+      "avg_score": 1.0
+    },
+    {
+      "word": "永宁",
+      "avg_score": 1.0
+    },
+    {
+      "word": "around",
+      "avg_score": 1.0
+    },
+    {
+      "word": "the",
+      "avg_score": 1.0
+    },
+    {
+      "word": "gulou",
+      "avg_score": 1.0
+    },
+    {
+      "word": "十一月",
+      "avg_score": 1.0
+    },
+    {
+      "word": "进出",
+      "avg_score": 1.0
+    },
+    {
+      "word": "初六",
+      "avg_score": 1.0
+    },
+    {
+      "word": "聚会",
+      "avg_score": 1.0
+    },
+    {
+      "word": "重要",
+      "avg_score": 1.0
+    },
+    {
+      "word": "异地",
+      "avg_score": 1.0
+    },
+    {
+      "word": "限号",
+      "avg_score": 1.0
+    },
+    {
+      "word": "玉石",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西安南站",
+      "avg_score": 1.0
+    },
+    {
+      "word": "一类",
+      "avg_score": 1.0
+    },
+    {
+      "word": "站票",
+      "avg_score": 1.0
+    },
+    {
+      "word": "零下",
+      "avg_score": 1.0
+    },
+    {
+      "word": "俩个",
+      "avg_score": 1.0
+    },
+    {
+      "word": "陕西人",
+      "avg_score": 1.0
+    },
+    {
+      "word": "咋样",
+      "avg_score": 1.0
+    },
+    {
+      "word": "须持",
+      "avg_score": 1.0
+    },
+    {
+      "word": "一点点",
+      "avg_score": 1.0
+    },
+    {
+      "word": "迪士尼",
+      "avg_score": 1.0
+    },
+    {
+      "word": "哈尔滨",
+      "avg_score": 1.0
+    },
+    {
+      "word": "爆满",
+      "avg_score": 1.0
+    },
+    {
+      "word": "带自",
+      "avg_score": 1.0
+    },
+    {
+      "word": "几家",
+      "avg_score": 1.0
+    },
+    {
+      "word": "秩序",
+      "avg_score": 1.0
+    },
+    {
+      "word": "用到",
+      "avg_score": 1.0
+    },
+    {
+      "word": "多带",
+      "avg_score": 1.0
+    },
+    {
+      "word": "自带",
+      "avg_score": 1.0
+    },
+    {
+      "word": "纸质",
+      "avg_score": 1.0
+    },
+    {
+      "word": "八点",
+      "avg_score": 1.0
+    },
+    {
+      "word": "马上",
+      "avg_score": 1.0
+    },
+    {
+      "word": "年票",
+      "avg_score": 1.0
+    },
+    {
+      "word": "多一些",
+      "avg_score": 1.0
+    },
+    {
+      "word": "清早",
+      "avg_score": 1.0
+    },
+    {
+      "word": "老人家",
+      "avg_score": 1.0
+    },
+    {
+      "word": "寄存",
+      "avg_score": 1.0
+    },
+    {
+      "word": "截止",
+      "avg_score": 1.0
+    },
+    {
+      "word": "站名",
+      "avg_score": 1.0
+    },
+    {
+      "word": "团体",
+      "avg_score": 1.0
+    }
+  ],
+  "hotel": [
+    {
+      "word": "雁塔路",
+      "avg_score": 1.0
+    },
+    {
+      "word": "胜利",
+      "avg_score": 1.0
+    },
+    {
+      "word": "世园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "珍藏",
+      "avg_score": 1.0
+    },
+    {
+      "word": "浪漫",
+      "avg_score": 1.0
+    },
+    {
+      "word": "玩玩",
+      "avg_score": 1.0
+    },
+    {
+      "word": "遮阳伞",
+      "avg_score": 1.0
+    },
+    {
+      "word": "我家",
+      "avg_score": 1.0
+    },
+    {
+      "word": "登山",
+      "avg_score": 1.0
+    },
+    {
+      "word": "没用",
+      "avg_score": 1.0
+    },
+    {
+      "word": "少数",
+      "avg_score": 1.0
+    },
+    {
+      "word": "田子坊",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西湖",
+      "avg_score": 1.0
+    },
+    {
+      "word": "游乐园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "未央湖",
+      "avg_score": 1.0
+    },
+    {
+      "word": "游乐场",
+      "avg_score": 1.0
+    },
+    {
+      "word": "候机楼",
+      "avg_score": 1.0
+    },
+    {
+      "word": "丹江口",
+      "avg_score": 1.0
+    },
+    {
+      "word": "招待所",
+      "avg_score": 1.0
+    },
+    {
+      "word": "单行",
+      "avg_score": 1.0
+    },
+    {
+      "word": "广西",
+      "avg_score": 1.0
+    },
+    {
+      "word": "孕妇",
+      "avg_score": 1.0
+    },
+    {
+      "word": "每间",
+      "avg_score": 1.0
+    },
+    {
+      "word": "别处",
+      "avg_score": 1.0
+    },
+    {
+      "word": "对不起",
+      "avg_score": 1.0
+    },
+    {
+      "word": "也许",
+      "avg_score": 1.0
+    },
+    {
+      "word": "拿到",
+      "avg_score": 1.0
+    },
+    {
+      "word": "首次",
+      "avg_score": 1.0
+    },
+    {
+      "word": "酒吧",
+      "avg_score": 1.0
+    },
+    {
+      "word": "自然界",
+      "avg_score": 1.0
+    },
+    {
+      "word": "刚去",
+      "avg_score": 1.0
+    },
+    {
+      "word": "小件",
+      "avg_score": 1.0
+    },
+    {
+      "word": "冷空气",
+      "avg_score": 1.0
+    },
+    {
+      "word": "爆发",
+      "avg_score": 1.0
+    },
+    {
+      "word": "实体",
+      "avg_score": 1.0
+    },
+    {
+      "word": "话题",
+      "avg_score": 1.0
+    },
+    {
+      "word": "关门",
+      "avg_score": 1.0
+    },
+    {
+      "word": "校园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "滑雪场",
+      "avg_score": 1.0
+    },
+    {
+      "word": "耽误",
+      "avg_score": 1.0
+    },
+    {
+      "word": "笼统",
+      "avg_score": 1.0
+    },
+    {
+      "word": "春运",
+      "avg_score": 1.0
+    },
+    {
+      "word": "香格里拉",
+      "avg_score": 1.0
+    },
+    {
+      "word": "兼职",
+      "avg_score": 1.0
+    },
+    {
+      "word": "穿点",
+      "avg_score": 1.0
+    },
+    {
+      "word": "极地馆",
+      "avg_score": 1.0
+    },
+    {
+      "word": "尽量避免",
+      "avg_score": 1.0
+    },
+    {
+      "word": "多半天",
+      "avg_score": 1.0
+    },
+    {
+      "word": "小伙伴",
+      "avg_score": 1.0
+    },
+    {
+      "word": "華山到",
+      "avg_score": 1.0
+    }
+  ],
+  "transport": [
+    {
+      "word": "天坛",
+      "avg_score": 1.0
+    },
+    {
+      "word": "糖坊",
+      "avg_score": 1.0
+    },
+    {
+      "word": "花谷",
+      "avg_score": 1.0
+    },
+    {
+      "word": "葛牌",
+      "avg_score": 1.0
+    },
+    {
+      "word": "荷花",
+      "avg_score": 1.0
+    },
+    {
+      "word": "采摘",
+      "avg_score": 1.0
+    },
+    {
+      "word": "东新街",
+      "avg_score": 1.0
+    },
+    {
+      "word": "朝元阁",
+      "avg_score": 1.0
+    },
+    {
+      "word": "彩虹桥",
+      "avg_score": 1.0
+    },
+    {
+      "word": "水陆庵",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西仓",
+      "avg_score": 1.0
+    },
+    {
+      "word": "唐延",
+      "avg_score": 1.0
+    },
+    {
+      "word": "科技馆",
+      "avg_score": 1.0
+    },
+    {
+      "word": "纪念堂",
+      "avg_score": 1.0
+    },
+    {
+      "word": "陶艺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "天文台",
+      "avg_score": 1.0
+    },
+    {
+      "word": "后山",
+      "avg_score": 1.0
+    },
+    {
+      "word": "广播电视",
+      "avg_score": 1.0
+    },
+    {
+      "word": "翠华山国家地质公园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "万花山",
+      "avg_score": 1.0
+    },
+    {
+      "word": "渭河",
+      "avg_score": 1.0
+    },
+    {
+      "word": "太华",
+      "avg_score": 1.0
+    },
+    {
+      "word": "学巷",
+      "avg_score": 1.0
+    },
+    {
+      "word": "胡同",
+      "avg_score": 1.0
+    },
+    {
+      "word": "土门",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西影路",
+      "avg_score": 1.0
+    },
+    {
+      "word": "鸿门宴",
+      "avg_score": 1.0
+    },
+    {
+      "word": "王寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西安美术学院",
+      "avg_score": 1.0
+    },
+    {
+      "word": "滑坡",
+      "avg_score": 1.0
+    },
+    {
+      "word": "现代农业",
+      "avg_score": 1.0
+    },
+    {
+      "word": "大道北",
+      "avg_score": 1.0
+    },
+    {
+      "word": "自然保护区",
+      "avg_score": 1.0
+    },
+    {
+      "word": "盛世",
+      "avg_score": 1.0
+    },
+    {
+      "word": "MOCA",
+      "avg_score": 1.0
+    },
+    {
+      "word": "商业广场",
+      "avg_score": 1.0
+    },
+    {
+      "word": "关公",
+      "avg_score": 1.0
+    },
+    {
+      "word": "艺术展",
+      "avg_score": 1.0
+    },
+    {
+      "word": "少儿",
+      "avg_score": 1.0
+    },
+    {
+      "word": "桃园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "龙泉寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "文化馆",
+      "avg_score": 1.0
+    },
+    {
+      "word": "MaKE",
+      "avg_score": 1.0
+    },
+    {
+      "word": "PRIVATE",
+      "avg_score": 1.0
+    },
+    {
+      "word": "领事馆",
+      "avg_score": 1.0
+    },
+    {
+      "word": "梨园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "未央湖",
+      "avg_score": 1.0
+    },
+    {
+      "word": "农民",
+      "avg_score": 1.0
+    },
+    {
+      "word": "昭慧",
+      "avg_score": 1.0
+    },
+    {
+      "word": "郭杜",
+      "avg_score": 1.0
+    }
+  ],
+  "shopping": [
+    {
+      "word": "粉巷",
+      "avg_score": 1.0
+    },
+    {
+      "word": "护城河",
+      "avg_score": 1.0
+    },
+    {
+      "word": "音乐学院",
+      "avg_score": 1.0
+    },
+    {
+      "word": "规则",
+      "avg_score": 1.0
+    },
+    {
+      "word": "宝庆寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "古寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "青龙寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "珍宝",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西二环",
+      "avg_score": 1.0
+    },
+    {
+      "word": "玄奘",
+      "avg_score": 1.0
+    },
+    {
+      "word": "行宫",
+      "avg_score": 1.0
+    },
+    {
+      "word": "明德门",
+      "avg_score": 1.0
+    },
+    {
+      "word": "唐延",
+      "avg_score": 1.0
+    },
+    {
+      "word": "草滩",
+      "avg_score": 1.0
+    },
+    {
+      "word": "大理",
+      "avg_score": 1.0
+    },
+    {
+      "word": "葛牌",
+      "avg_score": 1.0
+    },
+    {
+      "word": "相声",
+      "avg_score": 1.0
+    },
+    {
+      "word": "牡丹",
+      "avg_score": 1.0
+    },
+    {
+      "word": "荞麦",
+      "avg_score": 1.0
+    },
+    {
+      "word": "华宫",
+      "avg_score": 1.0
+    },
+    {
+      "word": "车辆厂",
+      "avg_score": 1.0
+    },
+    {
+      "word": "停放",
+      "avg_score": 1.0
+    },
+    {
+      "word": "三原县",
+      "avg_score": 1.0
+    },
+    {
+      "word": "金丝猴",
+      "avg_score": 1.0
+    },
+    {
+      "word": "富平县",
+      "avg_score": 1.0
+    },
+    {
+      "word": "工业",
+      "avg_score": 1.0
+    },
+    {
+      "word": "人人",
+      "avg_score": 1.0
+    },
+    {
+      "word": "十一",
+      "avg_score": 1.0
+    },
+    {
+      "word": "前进",
+      "avg_score": 1.0
+    },
+    {
+      "word": "圣母",
+      "avg_score": 1.0
+    },
+    {
+      "word": "富裕",
+      "avg_score": 1.0
+    },
+    {
+      "word": "互助",
+      "avg_score": 1.0
+    },
+    {
+      "word": "昭慧",
+      "avg_score": 1.0
+    },
+    {
+      "word": "三学街",
+      "avg_score": 1.0
+    },
+    {
+      "word": "药王",
+      "avg_score": 1.0
+    },
+    {
+      "word": "土门",
+      "avg_score": 1.0
+    },
+    {
+      "word": "战车",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西安交通大学",
+      "avg_score": 1.0
+    },
+    {
+      "word": "世界园艺博览会",
+      "avg_score": 1.0
+    },
+    {
+      "word": "长鸣",
+      "avg_score": 1.0
+    },
+    {
+      "word": "一道",
+      "avg_score": 1.0
+    },
+    {
+      "word": "眉县",
+      "avg_score": 1.0
+    },
+    {
+      "word": "沣惠",
+      "avg_score": 1.0
+    },
+    {
+      "word": "寺塔",
+      "avg_score": 1.0
+    },
+    {
+      "word": "石窟",
+      "avg_score": 1.0
+    },
+    {
+      "word": "北麓",
+      "avg_score": 1.0
+    },
+    {
+      "word": "家庄",
+      "avg_score": 1.0
+    },
+    {
+      "word": "社区",
+      "avg_score": 1.0
+    },
+    {
+      "word": "湘子庙街",
+      "avg_score": 1.0
+    },
+    {
+      "word": "歌舞",
+      "avg_score": 1.0
+    }
+  ],
+  "guide": [
+    {
+      "word": "南五台",
+      "avg_score": 1.0
+    },
+    {
+      "word": "赵公明",
+      "avg_score": 1.0
+    },
+    {
+      "word": "金龙峡",
+      "avg_score": 1.0
+    },
+    {
+      "word": "辋川",
+      "avg_score": 1.0
+    },
+    {
+      "word": "农耕",
+      "avg_score": 1.0
+    },
+    {
+      "word": "蓝田",
+      "avg_score": 1.0
+    },
+    {
+      "word": "牡丹",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西寺",
+      "avg_score": 1.0
+    },
+    {
+      "word": "梦幻",
+      "avg_score": 1.0
+    },
+    {
+      "word": "风沙",
+      "avg_score": 1.0
+    },
+    {
+      "word": "赶得及",
+      "avg_score": 1.0
+    },
+    {
+      "word": "有假",
+      "avg_score": 1.0
+    },
+    {
+      "word": "微风",
+      "avg_score": 1.0
+    },
+    {
+      "word": "友情",
+      "avg_score": 1.0
+    },
+    {
+      "word": "拜托",
+      "avg_score": 1.0
+    },
+    {
+      "word": "过路费",
+      "avg_score": 1.0
+    },
+    {
+      "word": "大陆性气候",
+      "avg_score": 1.0
+    },
+    {
+      "word": "一月份",
+      "avg_score": 1.0
+    },
+    {
+      "word": "初二",
+      "avg_score": 1.0
+    },
+    {
+      "word": "初五",
+      "avg_score": 1.0
+    },
+    {
+      "word": "汉服",
+      "avg_score": 1.0
+    },
+    {
+      "word": "冰雪",
+      "avg_score": 1.0
+    },
+    {
+      "word": "师傅",
+      "avg_score": 1.0
+    },
+    {
+      "word": "交通线路",
+      "avg_score": 1.0
+    },
+    {
+      "word": "游点",
+      "avg_score": 1.0
+    },
+    {
+      "word": "抢票",
+      "avg_score": 1.0
+    },
+    {
+      "word": "桂林",
+      "avg_score": 1.0
+    },
+    {
+      "word": "骗子",
+      "avg_score": 1.0
+    },
+    {
+      "word": "灵山",
+      "avg_score": 1.0
+    },
+    {
+      "word": "结伴同行",
+      "avg_score": 1.0
+    },
+    {
+      "word": "西安世博园",
+      "avg_score": 1.0
+    },
+    {
+      "word": "明码标价",
+      "avg_score": 1.0
+    },
+    {
+      "word": "特价机票",
+      "avg_score": 1.0
+    },
+    {
+      "word": "出入口",
+      "avg_score": 1.0
+    },
+    {
+      "word": "六年",
+      "avg_score": 1.0
+    },
+    {
+      "word": "高校",
+      "avg_score": 1.0
+    },
+    {
+      "word": "现金",
+      "avg_score": 1.0
+    },
+    {
+      "word": "羊皮",
+      "avg_score": 1.0
+    },
+    {
+      "word": "没车",
+      "avg_score": 1.0
+    },
+    {
+      "word": "道理",
+      "avg_score": 1.0
+    },
+    {
+      "word": "开演",
+      "avg_score": 1.0
+    },
+    {
+      "word": "兵俑",
+      "avg_score": 1.0
+    },
+    {
+      "word": "人少些",
+      "avg_score": 1.0
+    },
+    {
+      "word": "陕南",
+      "avg_score": 1.0
+    },
+    {
+      "word": "游该",
+      "avg_score": 1.0
+    },
+    {
+      "word": "先说",
+      "avg_score": 1.0
+    },
+    {
+      "word": "酒庄",
+      "avg_score": 1.0
+    },
+    {
+      "word": "车会",
+      "avg_score": 1.0
+    },
+    {
+      "word": "澳门",
+      "avg_score": 1.0
+    },
+    {
+      "word": "秦俑情",
+      "avg_score": 1.0
+    }
+  ]
+}

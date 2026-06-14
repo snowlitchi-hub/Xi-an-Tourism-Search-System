@@ -1,0 +1,76 @@
+{
+  "total_nodes": 2531,
+  "total_edges": 3810,
+  "node_types": {
+    "attraction": 1337,
+    "unknown": 1194
+  },
+  "edge_relations": {
+    "共现": 1448,
+    "特征": 1212,
+    "相关": 538,
+    "包含": 140,
+    "属性": 111,
+    "同类": 101,
+    "推荐": 74,
+    "位于": 73,
+    "邻近": 50,
+    "关联": 46,
+    "方式": 6,
+    "簇3": 6,
+    "怎么去": 3,
+    "簇0": 1,
+    "簇2": 1
+  },
+  "edge_source_types": {
+    "cooccurrence": 1448,
+    "keyword": 1212,
+    "dependency": 991,
+    "category": 101,
+    "proximity": 50,
+    "cluster": 8
+  },
+  "average_degree": 2.92,
+  "top_relations": [
+    {
+      "relation": "共现",
+      "count": 1448
+    },
+    {
+      "relation": "特征",
+      "count": 1212
+    },
+    {
+      "relation": "相关",
+      "count": 538
+    },
+    {
+      "relation": "包含",
+      "count": 140
+    },
+    {
+      "relation": "属性",
+      "count": 111
+    },
+    {
+      "relation": "同类",
+      "count": 101
+    },
+    {
+      "relation": "推荐",
+      "count": 74
+    },
+    {
+      "relation": "位于",
+      "count": 73
+    },
+    {
+      "relation": "邻近",
+      "count": 50
+    },
+    {
+      "relation": "关联",
+      "count": 46
+    }
+  ]
+}

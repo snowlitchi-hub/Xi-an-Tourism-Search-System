@@ -21,8 +21,29 @@ venv/
 # Logs
 code/log/
 
-# Output data (large generated files)
-code/output/
+# Output data — only track runtime-essential files, ignore pipeline intermediates
+code/output/*
+!code/output/inverted_index.json
+!code/output/term_dictionary.json
+!code/output/document_length.json
+!code/output/cleaned_documents.json
+!code/output/document_categories.json
+!code/output/document_clusters.json
+!code/output/cluster_profiles.json
+!code/output/final_keywords.json
+!code/output/global_final_keywords.json
+!code/output/champion_list.json
+!code/output/category_index.json
+!code/output/attraction_geo.json
+!code/output/category_profiles.json
+!code/output/index_statistics.json
+!code/output/viterbi_result_v2.json
+!code/output/category_nav/
+!code/output/category_nav/**
+!code/output/knowledge_graph/
+!code/output/knowledge_graph/**
+
+# Root-level output (not used at runtime, leftover from local runs)
 output/
 
 # OS

@@ -1,0 +1,302 @@
+{
+  "doc_16518": {
+    "cluster": 3
+  },
+  "doc_12390": {
+    "cluster": 5
+  },
+  "doc_15425": {
+    "cluster": 5
+  },
+  "doc_16776": {
+    "cluster": 1
+  },
+  "doc_11823": {
+    "cluster": 0
+  },
+  "doc_13408": {
+    "cluster": 2
+  },
+  "doc_14705": {
+    "cluster": 2
+  },
+  "doc_16588": {
+    "cluster": 0
+  },
+  "doc_12018": {
+    "cluster": 5
+  },
+  "doc_502": {
+    "cluster": 3
+  },
+  "doc_18490": {
+    "cluster": 3
+  },
+  "doc_11477": {
+    "cluster": 0
+  },
+  "doc_11478": {
+    "cluster": 0
+  },
+  "doc_18195": {
+    "cluster": 2
+  },
+  "doc_912": {
+    "cluster": 0
+  },
+  "doc_36": {
+    "cluster": 2
+  },
+  "doc_12965": {
+    "cluster": 3
+  },
+  "doc_15567": {
+    "cluster": 3
+  },
+  "doc_18324": {
+    "cluster": 4
+  },
+  "doc_18328": {
+    "cluster": 4
+  },
+  "doc_12389": {
+    "cluster": 5
+  },
+  "doc_15424": {
+    "cluster": 5
+  },
+  "doc_450": {
+    "cluster": 3
+  },
+  "doc_14122": {
+    "cluster": 0
+  },
+  "doc_10864": {
+    "cluster": 3
+  },
+  "doc_11820": {
+    "cluster": 5
+  },
+  "doc_13696": {
+    "cluster": 2
+  },
+  "doc_15631": {
+    "cluster": 2
+  },
+  "doc_12468": {
+    "cluster": 0
+  },
+  "doc_12968": {
+    "cluster": 3
+  },
+  "doc_15570": {
+    "cluster": 3
+  },
+  "doc_16927": {
+    "cluster": 5
+  },
+  "doc_10573": {
+    "cluster": 3
+  },
+  "doc_12967": {
+    "cluster": 3
+  },
+  "doc_15569": {
+    "cluster": 3
+  },
+  "doc_112": {
+    "cluster": 2
+  },
+  "doc_17110": {
+    "cluster": 3
+  },
+  "doc_17920": {
+    "cluster": 4
+  },
+  "doc_152": {
+    "cluster": 0
+  },
+  "doc_12548": {
+    "cluster": 0
+  },
+  "doc_18326": {
+    "cluster": 4
+  },
+  "doc_18333": {
+    "cluster": 4
+  },
+  "doc_16611": {
+    "cluster": 2
+  },
+  "doc_17468": {
+    "cluster": 3
+  },
+  "doc_12157": {
+    "cluster": 3
+  },
+  "doc_10969": {
+    "cluster": 0
+  },
+  "doc_11302": {
+    "cluster": 3
+  },
+  "doc_14488": {
+    "cluster": 2
+  },
+  "doc_10281": {
+    "cluster": 0
+  },
+  "doc_17999": {
+    "cluster": 1
+  },
+  "doc_504": {
+    "cluster": 3
+  },
+  "doc_13230": {
+    "cluster": 2
+  },
+  "doc_15595": {
+    "cluster": 2
+  },
+  "doc_11307": {
+    "cluster": 4
+  },
+  "doc_15949": {
+    "cluster": 2
+  },
+  "doc_19070": {
+    "cluster": 2
+  },
+  "doc_16152": {
+    "cluster": 1
+  },
+  "doc_16761": {
+    "cluster": 3
+  },
+  "doc_11172": {
+    "cluster": 1
+  },
+  "doc_14972": {
+    "cluster": 1
+  },
+  "doc_12569": {
+    "cluster": 3
+  },
+  "doc_16154": {
+    "cluster": 0
+  },
+  "doc_15366": {
+    "cluster": 2
+  },
+  "doc_15876": {
+    "cluster": 5
+  },
+  "doc_17923": {
+    "cluster": 4
+  },
+  "doc_10810": {
+    "cluster": 3
+  },
+  "doc_14849": {
+    "cluster": 3
+  },
+  "doc_20366": {
+    "cluster": 3
+  },
+  "doc_17913": {
+    "cluster": 4
+  },
+  "doc_17919": {
+    "cluster": 4
+  },
+  "doc_15050": {
+    "cluster": 1
+  },
+  "doc_18653": {
+    "cluster": 1
+  },
+  "doc_731": {
+    "cluster": 3
+  },
+  "doc_13451": {
+    "cluster": 2
+  },
+  "doc_15606": {
+    "cluster": 2
+  },
+  "doc_15491": {
+    "cluster": 3
+  },
+  "doc_18830": {
+    "cluster": 3
+  },
+  "doc_13038": {
+    "cluster": 5
+  },
+  "doc_18472": {
+    "cluster": 5
+  },
+  "doc_19244": {
+    "cluster": 3
+  },
+  "doc_12388": {
+    "cluster": 5
+  },
+  "doc_15423": {
+    "cluster": 5
+  },
+  "doc_17916": {
+    "cluster": 4
+  },
+  "doc_10586": {
+    "cluster": 3
+  },
+  "doc_14487": {
+    "cluster": 2
+  },
+  "doc_17360": {
+    "cluster": 5
+  },
+  "doc_18233": {
+    "cluster": 3
+  },
+  "doc_11179": {
+    "cluster": 3
+  },
+  "doc_11978": {
+    "cluster": 0
+  },
+  "doc_15349": {
+    "cluster": 0
+  },
+  "doc_18756": {
+    "cluster": 0
+  },
+  "doc_16319": {
+    "cluster": 1
+  },
+  "doc_19156": {
+    "cluster": 1
+  },
+  "doc_11304": {
+    "cluster": 3
+  },
+  "doc_16241": {
+    "cluster": 3
+  },
+  "doc_17038": {
+    "cluster": 1
+  },
+  "doc_10034": {
+    "cluster": 3
+  },
+  "doc_10507": {
+    "cluster": 1
+  },
+  "doc_13413": {
+    "cluster": 2
+  },
+  "doc_14710": {
+    "cluster": 2
+  }
+}
