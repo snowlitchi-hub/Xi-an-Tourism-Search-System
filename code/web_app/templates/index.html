@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西安旅游 · 智能检索</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts-wordcloud@2.1.0/dist/echarts-wordcloud.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- ==================== 头部 ==================== -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="site-title">长安 · 西安</h1>
+                <p class="site-subtitle">十三朝古都 · 智能旅游检索</p>
+                <div class="search-box">
+                    <form id="search-form" action="{{ url_for('search_page') }}" method="GET">
+                        <input type="text" name="query" class="search-input"
+                               placeholder="搜索景点、美食、住宿、交通..." autocomplete="off">
+                        <button type="submit" class="search-btn">探索</button>
+                    </form>
+                    <!-- 搜索联想下拉 -->
+                    <div id="suggestions" class="search-suggestions" style="display:none;"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ==================== 主内容 ==================== -->
+        <div class="main-content">
+            <!-- 左侧：分类导航 -->
+            <aside class="sidebar">
+                <h2 class="sidebar-title">分类导览</h2>
+                <div class="category-list" id="category-list">
+                    <!-- JS 动态渲染 -->
+                </div>
+            </aside>
+
+            <!-- 右侧：词云 + 快速搜索 -->
+            <main class="main-area">
+                <!-- 词云 -->
+                <div class="wordcloud-section">
+                    <h2 class="section-title">热门关键词</h2>
+                    <p class="section-desc">基于全局文档的热门词汇展示</p>
+                    <div id="wordcloud-chart" class="wordcloud-chart"></div>
+                </div>
+
+                <!-- 快速搜索 -->
+                <div class="quick-search-section">
+                    <h2 class="section-title">热门推荐</h2>
+                    <div class="quick-tags" id="quick-tags">
+                        <!-- JS 动态渲染 -->
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- ==================== 页脚 ==================== -->
+        <footer class="footer">
+            <p>西安旅游 · 智能检索系统 &copy; 2026</p>
+            <p>基于 BM25 全文检索算法 · 景区结构化数据 + 游客问答数据</p>
+        </footer>
+    </div>
+
+    <!-- JS 数据传递 -->
+    <script>
+        var globalKeywords = {{ global_keywords|tojson|safe }};
+        var categories = {{ categories|tojson|safe }};
+        var CATEGORY_CN = {{ CATEGORY_CN|tojson|safe }};
+
+        // ==================== 分类导航渲染 ====================
+        (function renderCategories() {
+            var container = document.getElementById('category-list');
+            if (!container || !categories) return;
+
+            var order = ['attraction', 'food', 'hotel', 'transport', 'shopping', 'guide'];
+            var html = '';
+            for (var i = 0; i < order.length; i++) {
+                var key = order[i];
+                var cat = categories[key];
+                if (!cat) continue;
+
+                var nameCN = CATEGORY_CN[key] || key;
+                var count = cat.count || 0;
+                var keywords = cat.keywords_top5 || [];
+
+                html += '<div class="category-card category-' + key + '" onclick="window.location.href=\'' +
+                        {{ url_for('search_page')|tojson|safe }} + '?category=' + key + '&query=\'">';
+                html += '<div class="category-card-header">';
+                html += '<span class="category-name">' + nameCN + '</span>';
+                html += '<span class="category-count">' + count + '篇</span>';
+                html += '</div>';
+                html += '<div class="category-keywords">';
+                for (var j = 0; j < keywords.length; j++) {
+                    html += '<span class="keyword-tag" onclick="event.stopPropagation(); window.location.href=\'' +
+                            {{ url_for('search_page')|tojson|safe }} + '?query=' + encodeURIComponent(keywords[j]) + '\'">' +
+                            escapeHtml(keywords[j]) + '</span>';
+                }
+                html += '</div>';
+                html += '</div>';
+            }
+            container.innerHTML = html;
+        })();
+
+        // ==================== 快速标签渲染 ====================
+        (function renderQuickTags() {
+            var container = document.getElementById('quick-tags');
+            if (!container || !categories) return;
+
+            var allKeywords = [];
+            var seen = {};
+            var order = ['attraction', 'food', 'hotel', 'transport', 'shopping', 'guide'];
+            for (var i = 0; i < order.length; i++) {
+                var cat = categories[order[i]];
+                if (!cat || !cat.keywords_top5) continue;
+                for (var j = 0; j < cat.keywords_top5.length; j++) {
+                    var kw = cat.keywords_top5[j];
+                    if (!seen[kw]) {
+                        seen[kw] = true;
+                        allKeywords.push(kw);
+                    }
+                }
+            }
+
+            // 随机打乱取前12个
+            for (var i = allKeywords.length - 1; i > 0; i--) {
+                var r = Math.floor(Math.random() * (i + 1));
+                var tmp = allKeywords[i];
+                allKeywords[i] = allKeywords[r];
+                allKeywords[r] = tmp;
+            }
+            var selected = allKeywords.slice(0, 12);
+
+            var html = '';
+            var baseUrl = {{ url_for('search_page')|tojson|safe }};
+            for (var i = 0; i < selected.length; i++) {
+                html += '<a href="' + baseUrl + '?query=' + encodeURIComponent(selected[i]) +
+                        '" class="quick-tag">' + escapeHtml(selected[i]) + '</a>';
+            }
+            container.innerHTML = html;
+        })();
+
+        // ==================== HTML转义 ====================
+        function escapeHtml(text) {
+            if (!text) return '';
+            var div = document.createElement('div');
+            div.appendChild(document.createTextNode(text));
+            return div.innerHTML;
+        }
+
+    </script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

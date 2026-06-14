@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ query }} - 西安旅游智能检索系统</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts-wordcloud@2.1.0/dist/echarts-wordcloud.min.js"></script>
+    <script>
+        window._AMapSecurityConfig = {
+            securityJsCode: '0d4e1cba49a12b49e53cf4b5609037a8'
+        };
+    </script>
+    <script src="https://webapi.amap.com/maps?v=2.0&key=6c5de1b28852fd93fde4759d35af9ada"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- ==================== 顶部导航（紧凑模式） ==================== -->
+        <header class="header compact-header">
+            <div class="header-content">
+                <div class="header-top">
+                    <a href="{{ url_for('index') }}" class="logo-link">长安 · 西安</a>
+                </div>
+                <div class="search-box">
+                    <form id="search-form" action="{{ url_for('search_page') }}" method="GET">
+                        <input type="text" name="query" class="search-input"
+                               value="{{ query }}" placeholder="搜索景点、美食、住宿、交通..."
+                               autocomplete="off" required>
+                        <button type="submit" class="search-btn">探索</button>
+                    </form>
+                    <div id="suggestions" class="search-suggestions" style="display:none;"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ==================== 导航栏（面包屑 + 返回/首页按钮） ==================== -->
+        <nav class="nav-bar" id="nav-bar" style="display:none;">
+            <button class="nav-back-btn" id="backBtn" onclick="goBack()" title="返回上一页">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                返回
+            </button>
+            <button class="nav-home-btn" id="homeBtn" onclick="goHome()" title="返回首页">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M2 8L8 2L14 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 7V13H12V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                首页
+            </button>
+            <div class="breadcrumb" id="breadcrumb"></div>
+        </nav>
+
+        <!-- 搜索统计信息 -->
+        <div class="search-info">
+            <span class="search-query">搜索结果: "<strong>{{ query }}</strong>"</span>
+            <span class="search-stats">共找到 <strong>{{ total }}</strong> 篇文档 ({{ search_time }}ms)</span>
+            {% if results %}
+            <button class="ai-planner-btn" id="ai-planner-btn" onclick="fetchItinerary()">
+                &#x2728; 智能行程规划
+            </button>
+            {% endif %}
+        </div>
+
+        <!-- ==================== 高德地图（展示景区位置） ==================== -->
+        {% if results %}
+        <div class="map-container" id="map-container">
+            <div class="map-empty-overlay" id="map-empty-overlay">
+                <div class="map-empty-icon">&#x1F30D;</div>
+                <span>正在加载地图...</span>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- ==================== 主内容 ==================== -->
+        <div class="main-content">
+            <!-- 左侧边栏 -->
+            <aside class="sidebar">
+                <!-- 分类过滤 -->
+                <h2 class="sidebar-title">分类筛选</h2>
+                <div class="category-filter">
+                    <div class="filter-item {{ '' if not selected_category else '' }}"
+                         onclick="window.location.href='{{ url_for('search_page') }}?query={{ query }}&page=1'">
+                        <span>全部</span>
+                        <span class="count-badge">{{ total }}</span>
+                    </div>
+                    {% for cat_key, cat_info in categories.items() %}
+                    <div class="filter-item category-{{ cat_key }} {{ 'active' if selected_category == cat_key else '' }}"
+                         onclick="window.location.href='{{ url_for('search_page') }}?query={{ query }}&category={{ cat_key }}&page=1'">
+                        <span>{{ cat_info.name_cn }}</span>
+                        <span class="count-badge">{{ category_counts.get(cat_key, 0) }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- 聚类主题 -->
+                {% if cluster_labels %}
+                <h2 class="sidebar-title" style="margin-top:20px;">聚类主题</h2>
+                <div class="cluster-filter">
+                    {% for label in cluster_labels %}
+                    <div class="cluster-item {{ 'active' if selected_cluster|string == label.cluster_id|string else '' }}"
+                         onclick="window.location.href='{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&cluster={{ label.cluster_id }}&page=1'">
+                        <span class="cluster-label">{{ label.label }}</span>
+                        <span class="count-badge">{{ label.count }}</span>
+                    </div>
+                    {% endfor %}
+                    {% if selected_cluster is not none %}
+                    <div class="cluster-item clear-filter"
+                         onclick="window.location.href='{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&page=1'">
+                        清除过滤
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+
+                <!-- AI 行程规划 -->
+                <div id="itinerary-panel" class="itinerary-panel" style="display:none;">
+                    <h2 class="sidebar-title" style="margin-top:20px;">
+                        <span class="itinerary-theme-icon">&#x1F9F3;</span>
+                        AI 行程规划
+                    </h2>
+                    <div id="itinerary-loading" class="itinerary-loading" style="display:none;">
+                        <div class="loading-spinner"></div>
+                        <span>智能规划中...</span>
+                    </div>
+                    <div id="itinerary-content"></div>
+                </div>
+            </aside>
+
+            <!-- 右侧主区域 -->
+            <main class="main-area">
+                {% if error %}
+                <div class="error-message">{{ error }}</div>
+                {% endif %}
+
+                {% if results %}
+                <!-- 聚类图表 -->
+                {% if cluster_labels %}
+                <div class="chart-section">
+                    <h3 class="section-title">聚类主题分布</h3>
+                    <div id="cluster-chart" class="cluster-chart"></div>
+                </div>
+                {% endif %}
+
+                <!-- 词云 -->
+                <div class="chart-section">
+                    <h3 class="section-title">相关关键词</h3>
+                    <div id="result-wordcloud" class="wordcloud-chart-small"></div>
+                </div>
+
+                <!-- 结果列表 -->
+                <div class="results-list">
+                    {% for result in results %}
+                    <div class="result-card">
+                        <div class="result-header">
+                            <span class="category-badge category-{{ result.category }}">
+                                {{ CATEGORY_CN.get(result.category, result.category) }}
+                            </span>
+                            <span class="bm25-score">BM25: {{ result.bm25_score }}</span>
+                            <span class="doc-id">#{{ result.doc_id }}</span>
+                        </div>
+                        <h3 class="result-title">
+                            <a href="javascript:void(0)" onclick="showDocument({{ result.doc_id }})">{{ result.title }}</a>
+                        </h3>
+                        <p class="result-summary">{{ result.summary | safe }}</p>
+                        <div class="result-keywords">
+                            {% for kw in result.keywords %}
+                            <span class="keyword-tag" onclick="window.location.href='{{ url_for('search_page') }}?query={{ kw }}'">{{ kw }}</span>
+                            {% endfor %}
+                            {% if result.source == 'attraction' %}
+                            <span class="keyword-tag kg-btn" onclick="showKnowledgeGraph('{{ result.title }}')">知识图谱</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- 分页 -->
+                {% if total_pages > 1 %}
+                <div class="pagination">
+                    {% if page > 1 %}
+                    <a href="{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&cluster={{ selected_cluster or '' }}&page={{ page - 1 }}" class="page-btn">上一页</a>
+                    {% endif %}
+
+                    {% set start_page = [1, page - 3]|max %}
+                    {% set end_page = [total_pages, page + 3]|min %}
+
+                    {% if start_page > 1 %}
+                    <a href="{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&cluster={{ selected_cluster or '' }}&page=1" class="page-num">1</a>
+                    {% if start_page > 2 %}
+                    <span class="page-ellipsis">...</span>
+                    {% endif %}
+                    {% endif %}
+
+                    {% for p in range(start_page, end_page + 1) %}
+                    <a href="{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&cluster={{ selected_cluster or '' }}&page={{ p }}"
+                       class="page-num {{ 'active' if p == page else '' }}">{{ p }}</a>
+                    {% endfor %}
+
+                    {% if end_page < total_pages %}
+                    {% if end_page < total_pages - 1 %}
+                    <span class="page-ellipsis">...</span>
+                    {% endif %}
+                    <a href="{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&cluster={{ selected_cluster or '' }}&page={{ total_pages }}" class="page-num">{{ total_pages }}</a>
+                    {% endif %}
+
+                    {% if page < total_pages %}
+                    <a href="{{ url_for('search_page') }}?query={{ query }}&category={{ selected_category or '' }}&cluster={{ selected_cluster or '' }}&page={{ page + 1 }}" class="page-btn">下一页</a>
+                    {% endif %}
+                </div>
+                {% endif %}
+
+                {% else %}
+                <!-- 无结果 -->
+                <div class="no-results">
+                    <h3>未找到相关结果</h3>
+                    <p>没有找到与 "{{ query }}" 相关的文档。</p>
+                    <p>建议：使用更简短的关键词，或尝试热门搜索</p>
+                    <div class="quick-tags" style="margin-top:15px;">
+                        <a href="{{ url_for('search_page') }}?query=兵马俑" class="quick-tag">兵马俑</a>
+                        <a href="{{ url_for('search_page') }}?query=大雁塔" class="quick-tag">大雁塔</a>
+                        <a href="{{ url_for('search_page') }}?query=回民街" class="quick-tag">回民街</a>
+                    </div>
+                </div>
+                {% endif %}
+            </main>
+        </div>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>西安旅游 · 智能检索系统 © 2026</p>
+        </footer>
+    </div>
+
+    <!-- 弹窗 -->
+    <div id="doc-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">文档详情</h3>
+                <span class="modal-close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body"><div id="modal-content"></div></div>
+        </div>
+    </div>
+
+    <div id="kg-modal" class="modal" style="display:none;">
+        <div class="modal-content kg-modal-content">
+            <div class="modal-header">
+                <h3 id="kg-title">知识图谱</h3>
+                <span class="modal-close" onclick="closeKGModal()">&times;</span>
+            </div>
+            <div class="modal-body" style="padding:0;"><div id="kg-chart" style="width:100%;height:600px;"></div></div>
+        </div>
+    </div>
+
+    <script>
+        var query = {{ query|tojson|safe }};
+        var searchResults = {{ results|tojson|safe }};
+        var globalKeywords = {{ global_keywords|tojson|safe }};
+        var clusterLabels = {{ cluster_labels|tojson|safe }};
+        var selectedCluster = {{ selected_cluster|tojson|safe }};
+        var selectedCategory = {{ selected_category|tojson|safe }};
+        var categories = {{ categories|tojson|safe }};
+        var CATEGORY_CN = {{ CATEGORY_CN|tojson|safe }};
+
+        // ==================== 面包屑导航初始化 ====================
+        (function() {
+            // 构建当前页状态，用于 pageStack
+            var clusterLabel = '';
+            if (selectedCluster !== null && clusterLabels && clusterLabels.length > 0) {
+                for (var _i = 0; _i < clusterLabels.length; _i++) {
+                    if (clusterLabels[_i].cluster_id == selectedCluster) {
+                        clusterLabel = clusterLabels[_i].label;
+                        break;
+                    }
+                }
+            }
+            window._pageState = {
+                query: query || '',
+                category: selectedCategory || '',
+                cluster: selectedCluster,
+                clusterLabel: clusterLabel,
+                page: {{ page }}
+            };
+        })();
+    </script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
