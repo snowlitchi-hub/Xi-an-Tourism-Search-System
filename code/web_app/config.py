@@ -40,7 +40,7 @@ if os.path.exists(_main_config_path):
 PAGE_SIZE = 10
 FLASK_HOST = "0.0.0.0"
 FLASK_PORT = 5000
-FLASK_DEBUG = True
+FLASK_DEBUG = False
 CACHE_TIMEOUT = 300
 
 CATEGORY_CN = {

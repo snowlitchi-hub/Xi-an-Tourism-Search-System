@@ -1,0 +1,24 @@
+# Exclude large CSV data files (not needed at runtime)
+data/*.csv
+
+# Exclude background photos (not used by web_app)
+backgroundphoto/
+
+# Exclude temp artifacts
+temp_repo/
+
+# Exclude offline processing scripts and intermediate artifacts
+code/output/*.json
+!code/output/inverted_index.json
+!code/output/term_dictionary.json
+!code/output/document_length.json
+!code/output/cleaned_documents.json
+!code/output/document_categories.json
+!code/output/document_clusters.json
+!code/output/cluster_profiles.json
+!code/output/final_keywords.json
+!code/output/global_final_keywords.json
+!code/output/category_index.json
+!code/output/attraction_geo.json
+!code/output/category_profiles.json
+!code/output/index_statistics.json

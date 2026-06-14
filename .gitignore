@@ -32,19 +32,21 @@ code/output/*
 !code/output/cluster_profiles.json
 !code/output/final_keywords.json
 !code/output/global_final_keywords.json
-!code/output/champion_list.json
 !code/output/category_index.json
 !code/output/attraction_geo.json
 !code/output/category_profiles.json
 !code/output/index_statistics.json
-!code/output/viterbi_result_v2.json
-!code/output/category_nav/
-!code/output/category_nav/**
 !code/output/knowledge_graph/
 !code/output/knowledge_graph/**
 
 # Root-level output (not used at runtime, leftover from local runs)
 output/
+
+# Background images (not needed for Vercel deployment)
+backgroundphoto/
+
+# Temp clone artifact
+temp_repo/
 
 # OS
 Thumbs.db
